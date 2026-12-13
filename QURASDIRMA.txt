@@ -1,0 +1,24 @@
+AZƏRBAYCAN RESPUBLİKASI DÖVLƏT STATİSTİKA KOMİTƏSİ
+HÜQUQİ AKTLAR REYESTRİ (akt.stat.gov.az) — PWA v4.2 (155 MB BAZA DƏSTƏYİ)
+
+ADDIM 1 — Bazanı sıxıb hissələrə bölün
+  1. Bu arxivi qovluğa çıxarın.
+  2. 155 MB-lıq "akt-baza-v3.json" faylınızı "baza_hazirla.py" faylının yanına kopyalayın.
+  3. Həmin qovluqda terminal (CMD / PowerShell) açıb icra edin:
+       python baza_hazirla.py
+  4. Skript "data/" qovluğu yaradacaq (içində baza-manifest.json və hər biri
+     təxminən 0.5–2 MB olan chunk-001.json.gz ... faylları).
+
+ADDIM 2 — GitHub Pages-ə yükləyin
+  GitHub repozitoriyasına 155 MB-lıq "akt-baza-v3.json" faylını YÜKLƏMƏYİN!
+  Yalnız bunları yükləyin:
+    - index.html
+    - manifest.json
+    - sw.js
+    - icons/ (qovluğu)
+    - data/  (yeni yaranmış qovluq — cəmi ~15–25 MB)
+
+ADDIM 3 — Telefonda quraşdırma
+  GitHub Pages HTTPS linkini Safari (iPhone) və ya Chrome (Android) ilə açın.
+  Tətbiq hissələri bir-bir yükləyib telefonun yaddaşına yazacaq, sonra
+  "Ana ekrana əlavə et" seçərək tam oflayn istifadə edə bilərsiniz.

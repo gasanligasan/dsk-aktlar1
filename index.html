@@ -1,0 +1,4312 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Azərbaycan Respublikası Dövlət Statistika Komitəsi — HÜQUQİ AKTLAR REYESTRİ | akt.stat.gov.az</title>
+
+  <!-- PWA & Mobil Quraşdırma Meta Teqləri (iOS + Android) -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#16325c" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="DSK Aktlar" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+
+  <style>
+    /* =====================================================================
+       100% OFLAYN DİZAYN SİSTEMİ (ZERO EXTERNAL CDN)
+       Azərbaycan Respublikası Dövlət Statistika Komitəsi — akt.stat.gov.az
+    ===================================================================== */
+    :root {
+      --navy-950: #0d2140;
+      --navy-900: #16325c;
+      --navy-800: #1e4278;
+      --navy-700: #275394;
+      --accent-teal: #1d9a8c;
+      --accent-teal-hover: #178074;
+      --table-hdr: #6c7d92;
+      --surface: #ffffff;
+      --bg: #f1f5f9;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --slate-400: #94a3b8;
+      --slate-500: #64748b;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-800: #1e293b;
+      --slate-900: #0f172a;
+      --green-bg: #dcfce7;
+      --green-text: #166534;
+      --green-border: #bbf7d0;
+      --amber-bg: #fef3c7;
+      --amber-text: #92400e;
+      --amber-border: #fde68a;
+      --red-bg: #fee2e2;
+      --red-text: #991b1b;
+      --red-border: #fecaca;
+      --sky-bg: #e0f2fe;
+      --sky-text: #075985;
+      --sky-border: #bae6fd;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.07);
+      --shadow-md: 0 6px 20px -6px rgba(15, 23, 42, 0.12);
+      --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, 0.28);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--slate-900);
+      -webkit-text-size-adjust: 100%;
+      -webkit-tap-highlight-color: transparent;
+      line-height: 1.5;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hidden { display: none !important; }
+    .wrap-safe { word-break: break-word; overflow-wrap: anywhere; }
+
+    /* =====================================================================
+       1-Cİ BLOK: ÜST BAŞLIQ (Tünd göy #16325c, 64–70px, YAPIŞMAYAN)
+    ===================================================================== */
+    .site-header {
+      background-color: #16325c;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: var(--shadow-sm);
+      position: static;
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      min-height: 66px;
+      margin: 0 auto;
+      padding: 8px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-btn {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      background: none;
+      border: none;
+      padding: 0;
+      color: inherit;
+      text-align: left;
+      cursor: pointer;
+      min-width: 0;
+    }
+
+    .brand-emblem {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text { min-width: 0; }
+
+    .brand-top {
+      margin: 0;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #cbd5e1;
+      line-height: 1.25;
+    }
+
+    .brand-main-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 1px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .domain-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-size: 10.5px;
+      font-weight: 700;
+      background: rgba(251, 191, 36, 0.16);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.34);
+    }
+
+    .offline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(245, 158, 11, 0.22);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      white-space: nowrap;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding-left: 14px;
+      border-left: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .nav-link-btn {
+      background: transparent;
+      border: none;
+      color: #e2e8f0;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+    .nav-link-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .db-count-pill {
+      display: inline-flex;
+      align-items: center;
+      height: 36px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 12px;
+      font-weight: 700;
+      color: #e2e8f0;
+      white-space: nowrap;
+    }
+
+    .hdr-btn {
+      height: 36px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease;
+      white-space: nowrap;
+    }
+    .hdr-btn-ghost { background: rgba(255, 255, 255, 0.10); color: #ffffff; border-color: rgba(255, 255, 255, 0.18); }
+    .hdr-btn-ghost:hover { background: rgba(255, 255, 255, 0.18); }
+    .hdr-btn-amber { background: #fbbf24; color: #0f172a; font-weight: 700; }
+    .hdr-btn-amber:hover { background: #fcd34d; }
+    .hdr-btn-green { background: #10b981; color: #022c22; font-weight: 700; }
+    .hdr-btn-green:hover { background: #34d399; }
+    .hdr-btn-danger { background: rgba(244, 63, 94, 0.22); color: #ffe4e6; border-color: rgba(251, 113, 133, 0.36); }
+    .hdr-btn-danger:hover { background: rgba(244, 63, 94, 0.34); }
+
+    /* Mobil menyu düyməsi və açılan panel */
+    .mobile-header-right {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .mobile-menu-toggle {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.10);
+      color: #ffffff;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-drawer {
+      background: var(--navy-950);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .mobile-drawer-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .mobile-drawer .hdr-btn {
+      width: 100%;
+      height: 42px;
+      font-size: 13.5px;
+    }
+
+    /* Avtomatik baza yenilənmə zolağı */
+    .sync-banner {
+      max-width: 920px;
+      margin: 0 auto 14px;
+      padding: 10px 14px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius-md);
+      color: var(--navy-900);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       ƏSAS KONTEYNER VƏ KARTLAR
+    ===================================================================== */
+    .main-container {
+      flex: 1;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* =====================================================================
+       2-Cİ BLOK: TƏMİZ AXTARIŞ KARTI
+    ===================================================================== */
+    .search-card {
+      max-width: 920px;
+      margin: 18px auto 0;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-header {
+      padding: 14px 22px;
+      background: var(--slate-50);
+      border-bottom: 1px solid var(--slate-200);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-header h2 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .card-body { padding: 22px; }
+
+    .form-stack { display: flex; flex-direction: column; gap: 16px; }
+    .form-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .form-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+
+    .field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+    .field label { font-size: 12.5px; font-weight: 700; color: var(--slate-700); }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="url"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 100%;
+      min-width: 0;
+      min-height: 40px;
+      padding: 8px 11px;
+      font-size: 14.5px;
+      font-family: inherit;
+      color: var(--slate-900);
+      background: #ffffff;
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-sm);
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    textarea { min-height: 120px; resize: vertical; }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--navy-800);
+      box-shadow: 0 0 0 3px rgba(22, 50, 92, 0.12);
+    }
+
+    .check-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .check-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 36px;
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--slate-200);
+      background: var(--slate-50);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--slate-700);
+      cursor: pointer;
+      user-select: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .check-pill:hover {
+      border-color: var(--navy-700);
+      background: #f0f5ff;
+    }
+    .check-pill input[type="checkbox"],
+    .check-pill input[type="radio"] {
+      width: 15px;
+      height: 15px;
+      margin: 0;
+      accent-color: var(--navy-900);
+      cursor: pointer;
+    }
+
+    .type-checkboxes {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .type-checkboxes .check-pill {
+      justify-content: flex-start;
+      background: #ffffff;
+      border-color: var(--slate-300);
+    }
+
+    .date-range-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Düymələr */
+    .btn-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--slate-200);
+    }
+
+    .btn-group { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+
+    .btn {
+      min-height: 40px;
+      padding: 8px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary { background: var(--navy-900); color: #ffffff; }
+    .btn-primary:hover { background: var(--navy-950); }
+    .btn-teal { background: var(--accent-teal); color: #ffffff; }
+    .btn-teal:hover { background: var(--accent-teal-hover); }
+    .btn-secondary { background: #eff6ff; color: var(--navy-900); border-color: #bfdbfe; }
+    .btn-secondary:hover { background: #dbeafe; }
+    .btn-neutral { background: var(--slate-100); color: var(--slate-700); border-color: var(--slate-300); }
+    .btn-neutral:hover { background: var(--slate-200); }
+    .btn-danger { background: var(--red-bg); color: var(--red-text); border-color: var(--red-border); }
+    .btn-danger:hover { background: #fecaca; }
+    .btn-sm { min-height: 34px; padding: 5px 11px; font-size: 12.5px; }
+    .btn-page-active { background: var(--navy-900); color: #ffffff; border-color: var(--navy-900); }
+
+    /* Status nişanları */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      line-height: 1.35;
+      white-space: nowrap;
+    }
+    .badge-active { background: var(--green-bg); color: var(--green-text); border-color: var(--green-border); }
+    .badge-repealed { background: var(--red-bg); color: var(--red-text); border-color: var(--red-border); }
+    .badge-pending { background: var(--amber-bg); color: var(--amber-text); border-color: var(--amber-border); }
+    .badge-type { background: #eef2ff; color: #312e81; border-color: #c7d2fe; }
+
+    /* =====================================================================
+       3-CÜ BLOK: AXTARIŞ NƏTİCƏLƏRİ SƏHİFƏSİ (E-QANUN.AZ ÜSLUBU)
+    ===================================================================== */
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--slate-500);
+      margin-bottom: 14px;
+    }
+    .breadcrumb a {
+      color: var(--slate-500);
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .breadcrumb a:hover { color: var(--navy-900); text-decoration: underline; }
+    .breadcrumb .current { color: var(--navy-800); font-weight: 700; }
+
+    .results-controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .results-filter-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toggle-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-sm);
+      background: var(--slate-50);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--slate-700);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .toggle-chip.active {
+      border-color: var(--navy-800);
+      background: #eff6ff;
+      color: var(--navy-900);
+    }
+    .toggle-switch {
+      width: 30px;
+      height: 17px;
+      border-radius: 999px;
+      background: var(--slate-400);
+      position: relative;
+      transition: background-color 0.15s ease;
+      flex-shrink: 0;
+    }
+    .toggle-switch::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #ffffff;
+      transition: transform 0.15s ease;
+    }
+    .toggle-chip.active .toggle-switch { background: var(--navy-900); }
+    .toggle-chip.active .toggle-switch::after { transform: translateX(13px); }
+
+    .strip-select {
+      width: auto !important;
+      min-height: 36px !important;
+      height: 36px;
+      padding: 4px 10px !important;
+      font-size: 12.5px !important;
+      font-weight: 600;
+      color: var(--slate-700);
+    }
+
+    .strip-search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+      flex: 1 1 260px;
+      max-width: 420px;
+    }
+
+    .strip-search-box {
+      position: relative;
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .strip-search-box input {
+      min-height: 36px;
+      height: 36px;
+      padding: 4px 32px 4px 10px;
+      font-size: 13px;
+      background: var(--slate-100);
+      border-color: var(--slate-200);
+    }
+    .strip-search-box input:focus { background: #ffffff; }
+
+    .strip-search-icon {
+      position: absolute;
+      right: 9px;
+      color: var(--slate-500);
+      pointer-events: none;
+      font-size: 13px;
+    }
+
+    /* 8 Sütunlu Cədvəl */
+    .results-table-wrap {
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .results-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .results-table thead th {
+      background: var(--table-hdr);
+      color: #ffffff;
+      text-align: left;
+      padding: 12px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      border-right: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .results-table thead th:last-child { border-right: none; }
+
+    .results-table thead th.sortable {
+      cursor: pointer;
+      user-select: none;
+    }
+    .results-table thead th.sortable:hover { background: #5a6c82; }
+    .sort-arrow { margin-left: 4px; font-size: 10px; opacity: 0.85; }
+
+    .results-table tbody td {
+      padding: 12px 11px;
+      border-bottom: 1px solid var(--slate-200);
+      vertical-align: middle;
+      color: var(--slate-800);
+    }
+    .results-table tbody tr:hover { background: #f8fafc; }
+    .results-table tbody tr:last-child td { border-bottom: none; }
+
+    .col-type-cell {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--slate-600);
+      text-transform: uppercase;
+      line-height: 1.3;
+      min-width: 118px;
+    }
+
+    .doc-link {
+      color: var(--slate-900);
+      text-decoration: none;
+      font-weight: 600;
+      line-height: 1.42;
+      display: inline;
+    }
+    .doc-link:hover {
+      color: var(--navy-800);
+      text-decoration: underline;
+    }
+    .doc-link.repealed-title {
+      color: #64748b;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .doc-link.repealed-title:hover {
+      color: #475569;
+      text-decoration: underline;
+    }
+
+    .results-cards { display: none; flex-direction: column; gap: 10px; }
+
+    .doc-card {
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      box-shadow: var(--shadow-sm);
+    }
+    .doc-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+    .doc-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 14px;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--slate-100);
+      font-size: 12px;
+      color: var(--slate-600);
+    }
+
+    .pagination-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 14px;
+      padding: 11px 15px;
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+    }
+    .page-info { font-size: 12.5px; font-weight: 600; color: var(--slate-600); }
+    .page-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+    .per-page-wrap { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--slate-600); font-weight: 600; }
+
+    /* =====================================================================
+       4-CÜ BLOK: SƏNƏD OXU EKRANI (BİR SƏTİRLİ VƏRƏQ+ALƏT ZOLAĞI)
+    ===================================================================== */
+    .reader-unified-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 7px 12px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .reader-left-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .reader-right-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .tab-btn {
+      height: 34px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--slate-700);
+      font-size: 12.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+    .tab-btn:hover { background: var(--slate-100); color: var(--navy-900); }
+    .tab-btn.active { background: var(--navy-900); color: #ffffff; }
+
+    .bar-sep {
+      width: 1px;
+      height: 22px;
+      background: var(--slate-200);
+      margin: 0 2px;
+      flex-shrink: 0;
+    }
+
+    .tool-btn {
+      height: 34px;
+      padding: 0 9px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--slate-300);
+      background: #ffffff;
+      color: var(--slate-700);
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .tool-btn:hover { background: var(--slate-100); color: var(--navy-900); border-color: var(--navy-700); }
+    .tool-btn.active-toggle { background: #eff6ff; border-color: var(--navy-800); color: var(--navy-900); }
+
+    .in-doc-search {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-sm);
+      padding: 0 5px;
+      height: 34px;
+    }
+    .in-doc-search input {
+      border: none;
+      background: transparent;
+      min-height: 28px;
+      height: 28px;
+      padding: 2px 5px;
+      width: 130px;
+      font-size: 12.5px;
+      box-shadow: none !important;
+    }
+    .match-counter {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--slate-500);
+      min-width: 34px;
+      text-align: center;
+    }
+    .icon-btn {
+      width: 24px;
+      height: 24px;
+      border: 1px solid var(--slate-200);
+      background: #ffffff;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--slate-700);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+    .icon-btn:hover { background: var(--slate-100); color: var(--navy-900); }
+
+    /* Mobil aşağı sabit oxu alət paneli (yalnız <=768px) */
+    .mobile-reader-search-bar {
+      display: none;
+      position: fixed;
+      left: 10px;
+      right: 10px;
+      bottom: calc(62px + env(safe-area-inset-bottom, 0px));
+      z-index: 44;
+      background: #ffffff;
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-md);
+      padding: 6px 8px;
+      box-shadow: var(--shadow-lg);
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mobile-reader-search-bar input {
+      border: none;
+      background: var(--slate-50);
+      min-height: 36px;
+      height: 36px;
+      padding: 4px 10px;
+      font-size: 16px;
+      flex: 1;
+    }
+
+    .mobile-reader-dock {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--slate-200);
+      padding: 7px 10px calc(7px + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .dock-btn {
+      flex: 1;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--slate-200);
+      background: var(--slate-50);
+      color: var(--slate-800);
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 0 4px;
+      white-space: nowrap;
+    }
+    .dock-btn.active-toggle {
+      background: #eff6ff;
+      border-color: var(--navy-800);
+      color: var(--navy-900);
+    }
+
+    /* Sənəd Başlıq Kartı */
+    .reader-header-card {
+      max-width: 940px;
+      margin: 0 auto 14px;
+      padding: 16px 22px;
+    }
+
+    .reader-title {
+      margin: 8px 0 12px;
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.38;
+    }
+
+    .key-facts-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+    }
+    .kf-label { display: block; font-size: 10.5px; font-weight: 700; color: var(--slate-500); text-transform: uppercase; }
+    .kf-val { font-weight: 700; color: var(--navy-900); }
+
+    /* A4 Vərəq Oxuyucusu — Bəndlərarası məsafə = sətirlərarası məsafə */
+    .doc-sheet {
+      max-width: 940px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 34px 44px;
+      box-shadow: var(--shadow-md);
+      color: #111827;
+      overflow-wrap: break-word;
+      line-height: 1.55;
+      font-size: 16px;
+    }
+
+    .doc-sheet.font-serif { font-family: "Times New Roman", Times, Georgia, serif; }
+    .doc-sheet.font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+
+    .doc-sheet p,
+    .doc-sheet div:not(.table-wrap),
+    .doc-sheet li,
+    .doc-sheet blockquote {
+      margin-top: 0 !important;
+      margin-bottom: 0 !important;
+      padding-top: 0;
+      padding-bottom: 0;
+      line-height: inherit;
+    }
+    .doc-sheet ul, .doc-sheet ol {
+      margin-top: 0;
+      margin-bottom: 0;
+      padding-left: 24px;
+    }
+    .doc-sheet h1, .doc-sheet h2, .doc-sheet h3, .doc-sheet h4 {
+      margin: 0.4em 0 0.25em;
+      line-height: 1.35;
+    }
+    .doc-sheet img { max-width: 100%; height: auto; }
+
+    .doc-sheet [data-strike="true"],
+    .doc-sheet s,
+    .doc-sheet del,
+    .doc-sheet strike {
+      text-decoration: line-through;
+      color: #94a3b8;
+    }
+
+    .doc-sheet.hide-strikes [data-strike="true"],
+    .doc-sheet.hide-strikes s,
+    .doc-sheet.hide-strikes del,
+    .doc-sheet.hide-strikes strike {
+      display: none !important;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid var(--slate-300);
+      border-radius: 4px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .doc-sheet table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88em;
+      line-height: 1.35;
+    }
+
+    .doc-sheet th, .doc-sheet td {
+      border: 1px solid #94a3b8;
+      padding: 5px 7px;
+      vertical-align: top;
+    }
+    .doc-sheet th { background: #f1f5f9; font-weight: 700; }
+
+    .doc-sheet a.internal-act-link {
+      color: #1d4ed8;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .doc-sheet a.internal-act-link:hover { background: #dbeafe; border-radius: 2px; }
+
+    .doc-sheet a.external-act-link {
+      color: #475569;
+      text-decoration: underline dotted;
+      text-underline-offset: 2px;
+    }
+    .doc-sheet a.external-act-link::after {
+      content: " ↗";
+      font-size: 0.78em;
+      color: #64748b;
+    }
+
+    mark.doc-hl {
+      background: #fef08a;
+      color: #0f172a;
+      padding: 0 1px;
+      border-radius: 2px;
+    }
+    mark.doc-hl.current {
+      background: #f97316;
+      color: #ffffff;
+    }
+
+    .reader-subpanel {
+      max-width: 940px;
+      margin: 0 auto;
+    }
+
+    .req-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    .req-table th, .req-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--slate-200);
+      text-align: left;
+      vertical-align: top;
+    }
+    .req-table th {
+      width: 30%;
+      background: var(--slate-50);
+      color: var(--slate-600);
+      font-weight: 700;
+    }
+    .req-table tr:last-child th, .req-table tr:last-child td { border-bottom: none; }
+
+    .rel-section { margin-bottom: 20px; }
+    .rel-section h3 {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .rel-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      padding: 11px 14px;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      background: var(--slate-50);
+      margin-bottom: 8px;
+      transition: all 0.14s ease;
+    }
+    .rel-card:hover { border-color: var(--navy-800); background: #eff6ff; }
+
+    /* =====================================================================
+       MODALLAR
+    ===================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(15, 23, 42, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      width: 100%;
+      max-width: 540px;
+      max-height: 92vh;
+      max-height: 92dvh;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-box.modal-lg { max-width: 900px; }
+
+    .modal-header {
+      padding: 13px 18px;
+      background: var(--navy-900);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .modal-header h3 { margin: 0; font-size: 15.5px; font-weight: 700; }
+
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: none;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-body { padding: 18px 20px; overflow-y: auto; flex: 1; }
+    .modal-footer {
+      padding: 11px 18px calc(11px + env(safe-area-inset-bottom, 0px));
+      background: var(--slate-50);
+      border-top: 1px solid var(--slate-200);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .admin-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .dept-list-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 12px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--slate-800);
+    }
+
+    .progress-wrap {
+      width: 100%;
+      background: var(--slate-200);
+      border-radius: 999px;
+      height: 10px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--navy-900), #10b981);
+      transition: width 0.2s ease;
+    }
+
+    .toast {
+      position: fixed;
+      top: calc(16px + env(safe-area-inset-top, 0px));
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 80;
+      max-width: 92vw;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      background: var(--navy-950);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      border-left: 4px solid #34d399;
+      text-align: center;
+    }
+    .toast.toast-error { border-left-color: #f87171; background: #450a0a; }
+
+    .site-footer {
+      background: #ffffff;
+      border-top: 1px solid var(--slate-200);
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+      text-align: center;
+      font-size: 12px;
+      color: var(--slate-500);
+    }
+
+    .ios-step-list {
+      margin: 0;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--slate-700);
+    }
+
+    /* =====================================================================
+       MOBİL ADAPTASİYA (iPhone + Android PWA UX)
+    ===================================================================== */
+    @media (max-width: 860px) {
+      .type-checkboxes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        min-height: 58px;
+        padding: 8px 12px;
+        flex-wrap: nowrap;
+        gap: 8px;
+      }
+      .header-left { flex: 1; min-width: 0; gap: 0; }
+      .header-nav, .header-actions { display: none !important; }
+      .mobile-header-right { display: flex; }
+      .brand-emblem { width: 34px; height: 34px; }
+      .brand-top { font-size: 10.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .brand-title { font-size: 13.5px; }
+      .domain-badge { display: none; }
+
+      input[type="text"],
+      input[type="password"],
+      input[type="url"],
+      input[type="date"],
+      select,
+      textarea {
+        font-size: 16px !important;
+        min-height: 44px;
+      }
+      .strip-select {
+        font-size: 15px !important;
+        min-height: 40px !important;
+        height: 40px;
+      }
+      .strip-search-box input {
+        font-size: 16px !important;
+        min-height: 40px;
+        height: 40px;
+      }
+
+      .results-table-wrap { display: none; }
+      .results-cards { display: flex; }
+      .strip-search-wrap { margin-left: 0; max-width: 100%; width: 100%; }
+
+      .reader-unified-bar {
+        position: sticky;
+        top: 0;
+        padding: 6px 8px;
+        margin-bottom: 10px;
+      }
+      .reader-left-group {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .reader-left-group::-webkit-scrollbar { display: none; }
+      .reader-right-group { display: none !important; }
+      .mobile-reader-dock { display: flex; }
+      .mobile-reader-search-bar.open { display: flex; }
+      #viewReader { padding-bottom: 72px; }
+      .doc-sheet { padding: 18px 14px; }
+      .reader-header-card { padding: 14px; }
+      .reader-title { font-size: 16px; }
+      .req-table th { width: 42%; }
+    }
+
+    @media (max-width: 640px) {
+      .main-container { padding: 12px 12px 32px; }
+      .search-card { margin-top: 4px; }
+      .card-body { padding: 15px; }
+      .form-grid-2, .form-grid-3, .date-range-row { grid-template-columns: 1fr; }
+      .btn-bar .btn { flex: 1; min-height: 44px; }
+      .modal-backdrop { align-items: flex-end; padding: 0; }
+      .modal-box, .modal-box.modal-lg { max-width: 100%; border-radius: 16px 16px 0 0; }
+    }
+
+    /* =====================================================================
+       ÇAP / PDF REJİMİ (TAM ÇOXSƏHİFƏLİ A4 DƏSTƏYİ — KƏSİLMƏSİZ)
+    ===================================================================== */
+    @page {
+      size: A4 portrait;
+      margin: 15mm 14mm;
+    }
+
+    @media print {
+      .no-print,
+      .site-header,
+      .site-footer,
+      .reader-unified-bar,
+      .mobile-reader-dock,
+      .mobile-reader-search-bar,
+      .sync-banner,
+      .modal-backdrop,
+      .toast {
+        display: none !important;
+      }
+
+      html, body {
+        display: block !important;
+        height: auto !important;
+        min-height: 0 !important;
+        overflow: visible !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+
+      .main-container,
+      #viewReader,
+      #tabPanelText,
+      .reader-header-card,
+      .doc-sheet {
+        display: block !important;
+        position: static !important;
+        overflow: visible !important;
+        height: auto !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+      }
+
+      .reader-header-card {
+        margin-bottom: 12pt !important;
+        padding-bottom: 8pt !important;
+        border-bottom: 1px solid #94a3b8 !important;
+      }
+
+      .key-facts-bar {
+        background: #ffffff !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 6pt 8pt !important;
+      }
+
+      .doc-sheet {
+        font-size: 11.5pt !important;
+        line-height: 1.45 !important;
+      }
+
+      .table-wrap {
+        overflow: visible !important;
+        border: none !important;
+        margin: 8pt 0 !important;
+      }
+
+      .doc-sheet table {
+        width: 100% !important;
+        font-size: 8.5pt !important;
+        page-break-inside: auto;
+      }
+
+      .doc-sheet tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+
+      .doc-sheet thead {
+        display: table-header-group;
+      }
+
+      .doc-sheet a {
+        color: #000000 !important;
+        text-decoration: none !important;
+      }
+      .doc-sheet a.external-act-link::after {
+        content: "" !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =====================================================================
+       1-Cİ BLOK: ÜST BAŞLIQ
+  ====================================================================== -->
+  <header class="site-header no-print">
+    <div class="header-inner">
+      <div class="header-left">
+        <button type="button" class="brand-btn" onclick="goHome()">
+          <div class="brand-emblem" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="4" width="24" height="24" rx="5" stroke="#fbbf24" stroke-width="2"/>
+              <path d="M9 22V16M13.66 22V12M18.33 22V14M23 22V9" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M8 9.5H15" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <p class="brand-top">Azərbaycan Respublikası Dövlət Statistika Komitəsi</p>
+            <div class="brand-main-row">
+              <h1 class="brand-title">HÜQUQİ AKTLAR REYESTRİ</h1>
+              <span class="domain-badge">akt.stat.gov.az</span>
+              <span id="offlineBadge" class="offline-pill hidden">Oflayn</span>
+            </div>
+          </div>
+        </button>
+
+        <nav class="header-nav" aria-label="Əsas bölmələr">
+          <button type="button" class="nav-link-btn" onclick="openRefModal('legislation')">Qanunvericilik</button>
+          <button type="button" class="nav-link-btn" onclick="openRefModal('charters')">Əsasnamələr</button>
+        </nav>
+      </div>
+
+      <!-- Masaüstü sağ düymələr -->
+      <div class="header-actions">
+        <div class="db-count-pill" id="headerCountBadge">Bazadakı sənəd: 0</div>
+        <button type="button" id="btnPwaInstallDesk" class="hdr-btn hdr-btn-ghost hidden" onclick="triggerPwaInstall()">📲 Quraşdır</button>
+        <button type="button" class="hdr-btn hdr-btn-ghost" onclick="openSettingsModal()">⚙ Tənzimləmələr</button>
+        <button type="button" id="btnAdminLogin" class="hdr-btn hdr-btn-amber" onclick="openLoginModal()">Admin girişi</button>
+        <button type="button" id="btnAdminManage" class="hdr-btn hdr-btn-green hidden" onclick="openAdminModal('import')">+ İdarəetmə</button>
+        <button type="button" id="btnAdminLogout" class="hdr-btn hdr-btn-danger hidden" onclick="logoutAdmin()">Çıxış</button>
+      </div>
+
+      <!-- Mobil sağ düymələr -->
+      <div class="mobile-header-right">
+        <span class="db-count-pill" id="mobileCountBadge" style="height:32px; padding:0 8px; font-size:11.5px;">0</span>
+        <button type="button" id="btnMobileMenu" class="mobile-menu-toggle" aria-label="Menyu" onclick="toggleMobileDrawer()">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobil açılan menyu paneli -->
+    <div id="mobileDrawer" class="mobile-drawer hidden">
+      <div class="mobile-drawer-row">
+        <button type="button" class="hdr-btn hdr-btn-ghost" onclick="closeMobileDrawer(); openRefModal('legislation')">Qanunvericilik</button>
+        <button type="button" class="hdr-btn hdr-btn-ghost" onclick="closeMobileDrawer(); openRefModal('charters')">Əsasnamələr</button>
+      </div>
+      <div class="mobile-drawer-row">
+        <button type="button" class="hdr-btn hdr-btn-ghost" onclick="closeMobileDrawer(); openSettingsModal()">⚙ Tənzimləmələr</button>
+        <button type="button" id="btnMobSync" class="hdr-btn hdr-btn-ghost" onclick="closeMobileDrawer(); syncFromServerJson(true)">🔄 Bazanı yenilə</button>
+      </div>
+      <button type="button" id="btnPwaInstallMob" class="hdr-btn hdr-btn-green hidden" onclick="closeMobileDrawer(); triggerPwaInstall()">📲 Ana ekrana əlavə et</button>
+      <div class="mobile-drawer-row" id="mobAdminRowGuest">
+        <button type="button" class="hdr-btn hdr-btn-amber" style="grid-column:1 / -1;" onclick="closeMobileDrawer(); openLoginModal()">Admin girişi</button>
+      </div>
+      <div class="mobile-drawer-row hidden" id="mobAdminRowLogged">
+        <button type="button" class="hdr-btn hdr-btn-green" onclick="closeMobileDrawer(); openAdminModal('import')">+ İdarəetmə</button>
+        <button type="button" class="hdr-btn hdr-btn-danger" onclick="closeMobileDrawer(); logoutAdmin()">Çıxış</button>
+      </div>
+    </div>
+  </header>
+
+  <input type="file" id="jsonFileInput" accept=".json,application/json" class="hidden" onchange="handleJsonImport(event)" />
+  <input type="file" id="readerAttachInput" multiple class="hidden" onchange="handleReaderAttachmentUpload(event)" />
+
+  <!-- =====================================================================
+       ƏSAS MƏZMUN
+  ====================================================================== -->
+  <main class="main-container">
+
+    <!-- Avtomatik baza sinxronizasiya zolağı -->
+    <div id="syncBanner" class="sync-banner hidden no-print">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+        <span id="syncBannerText">Oflayn baza yenilənir...</span>
+        <span id="syncBannerPct">0%</span>
+      </div>
+      <div class="progress-wrap"><div class="progress-fill" id="syncBannerFill"></div></div>
+    </div>
+
+    <!-- 2-Cİ BLOK: TƏMİZ AXTARIŞ KARTI -->
+    <section id="viewSearch">
+      <div class="card search-card">
+        <div class="card-header">
+          <h2>Axtarış</h2>
+        </div>
+
+        <div class="card-body">
+          <form id="searchForm" class="form-stack" onsubmit="handleSearchSubmit(event)">
+            <div class="field">
+              <label for="searchWord">Axtarış sözü</label>
+              <input type="text" id="searchWord" autocomplete="off" />
+              <div class="check-row" style="margin-top:4px;">
+                <label class="check-pill">
+                  <input type="checkbox" id="optExact" />
+                  <span>Dəqiq uyğunluq</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" id="optInTitle" checked />
+                  <span>Başlıqda</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" id="optInText" />
+                  <span>Mətndə</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Aktın növü</label>
+              <div class="type-checkboxes" id="searchTypeGroup">
+                <label class="check-pill">
+                  <input type="checkbox" name="searchTypeCheck" value="Qərar" />
+                  <span>Qərar</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="searchTypeCheck" value="Kollegiya Qərarı" />
+                  <span>Kollegiya Qərarı</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="searchTypeCheck" value="Sərəncam" />
+                  <span>Sərəncam</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="searchTypeCheck" value="Əmr" />
+                  <span>Əmr</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field">
+                <label for="searchNumber">Aktın nömrəsi</label>
+                <input type="text" id="searchNumber" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="searchHadr">HADR qeydiyyat nömrəsi</label>
+                <input type="text" id="searchHadr" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label>Qəbul tarixi</label>
+                <div class="date-range-row">
+                  <input type="date" id="searchDateFrom" aria-label="Qəbul tarixi başlanğıc" />
+                  <input type="date" id="searchDateTo" aria-label="Qəbul tarixi son" />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field">
+                <label for="searchStatus">Status</label>
+                <select id="searchStatus">
+                  <option value="">Hamısı</option>
+                  <option value="Qüvvədədir">Qüvvədədir</option>
+                  <option value="Ləğv olunub">Ləğv olunub</option>
+                  <option value="Qüvvədən düşmüşdür">Qüvvədən düşmüşdür</option>
+                  <option value="Qüvvəyə minməyib">Qüvvəyə minməyib</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="searchDepartment">Məsul şöbə</label>
+                <select id="searchDepartment">
+                  <option value="">Hamısı</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="searchRole">Aktın rolu</label>
+                <select id="searchRole">
+                  <option value="">Hamısı</option>
+                  <option value="main">Əsas sənəd</option>
+                  <option value="amend">Dəyişiklik</option>
+                  <option value="repeal">Ləğv</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="btn-bar">
+              <button type="button" class="btn btn-neutral" onclick="resetSearchForm()">Təmizlə</button>
+              <button type="submit" class="btn btn-primary">AXTAR</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-CÜ BLOK: AXTARIŞ NƏTİCƏLƏRİ SƏHİFƏSİ -->
+    <section id="viewResults" class="hidden">
+      <div class="breadcrumb">
+        <a onclick="goHome()">Ana Səhifə</a>
+        <span>&gt;</span>
+        <span class="current">Axtarış Nəticələri</span>
+      </div>
+
+      <div class="results-controls-top">
+        <button type="button" class="btn btn-teal btn-sm" onclick="editSearchCriteria()">SEÇİMLƏRİ DƏYİŞ</button>
+        <div class="page-info" id="resultsCountSummary">Tapılan sənədlər: 0</div>
+      </div>
+
+      <div class="results-filter-strip">
+        <button type="button" class="toggle-chip" id="chipHadrOnly" onclick="toggleResultsChip('hadr')">
+          <span>Hüquqi Aktların Dövlət Reyestri</span>
+          <span class="toggle-switch" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" class="toggle-chip" id="chipMainOnly" onclick="toggleResultsChip('main')">
+          <span>Əsas sənəd</span>
+          <span class="toggle-switch" aria-hidden="true"></span>
+        </button>
+
+        <select id="resQuickStatus" class="strip-select" onchange="applyResultsQuickFilters()">
+          <option value="">Status: Hamısı</option>
+          <option value="Qüvvədədir">Qüvvədədir</option>
+          <option value="Ləğv olunub">Ləğv olunub</option>
+          <option value="Qüvvədən düşmüşdür">Qüvvədən düşmüşdür</option>
+          <option value="Qüvvəyə minməyib">Qüvvəyə minməyib</option>
+        </select>
+
+        <div class="strip-search-wrap">
+          <select id="resQuickScope" class="strip-select" onchange="applyResultsQuickFilters()">
+            <option value="title">Ad üzrə</option>
+            <option value="text">Mətn üzrə</option>
+          </select>
+          <div class="strip-search-box">
+            <input type="text" id="resQuickQuery" aria-label="Nəticələr içində axtarış" oninput="applyResultsQuickFilters()" />
+            <span class="strip-search-icon" aria-hidden="true">🔍</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-table-wrap">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th style="width:48px;">№</th>
+              <th style="width:130px;">Növü</th>
+              <th>Sənədin adı</th>
+              <th style="width:165px;">Məsul şöbə</th>
+              <th class="sortable" style="width:118px;" onclick="toggleSort('number')">
+                Nömrəsi <span class="sort-arrow" id="sortIcon_number"></span>
+              </th>
+              <th class="sortable" style="width:142px;" onclick="toggleSort('hadr')">
+                Reyestr nömrəsi <span class="sort-arrow" id="sortIcon_hadr"></span>
+              </th>
+              <th class="sortable" style="width:132px;" onclick="toggleSort('date')">
+                Qəbul edilmə tarixi <span class="sort-arrow" id="sortIcon_date">▼</span>
+              </th>
+              <th style="width:128px;">Status</th>
+            </tr>
+          </thead>
+          <tbody id="resultsTableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="resultsCards" class="results-cards"></div>
+      <div id="resultsPagination" class="pagination-bar"></div>
+    </section>
+
+    <!-- 4-CÜ BLOK: SƏNƏD OXU EKRANI -->
+    <section id="viewReader" class="hidden">
+      <div class="reader-unified-bar no-print">
+        <div class="reader-left-group" id="readerTabsBar">
+          <button type="button" class="tool-btn" id="btnReaderBack" onclick="navigateBack()">← Geri</button>
+          <span class="bar-sep"></span>
+          <button type="button" class="tab-btn active" data-tab="text" onclick="switchReaderTab('text')">Mətn</button>
+          <button type="button" class="tab-btn" data-tab="requisites" onclick="switchReaderTab('requisites')">Rekvizitlər</button>
+          <button type="button" class="tab-btn" data-tab="related" onclick="switchReaderTab('related')" id="tabBtnRelated">Əlaqəli sənədlər (0)</button>
+          <button type="button" class="tab-btn" data-tab="attachments" onclick="switchReaderTab('attachments')" id="tabBtnAttachments">Qoşmalar (0)</button>
+        </div>
+
+        <div class="reader-right-group">
+          <div class="in-doc-search">
+            <input type="text" id="inDocSearchInput" aria-label="Mətn daxilində axtarış" oninput="syncInDocSearch('desk')" onkeydown="if(event.key==='Enter'){event.preventDefault(); jumpInDocMatch(1);}" />
+            <span class="match-counter" id="inDocMatchCount">0/0</span>
+            <button type="button" class="icon-btn" title="Əvvəlki" onclick="jumpInDocMatch(-1)">▲</button>
+            <button type="button" class="icon-btn" title="Növbəti" onclick="jumpInDocMatch(1)">▼</button>
+          </div>
+
+          <button type="button" class="tool-btn" id="btnToggleStrikes" onclick="toggleStrikeVisibility()" title="Çıxarılmış hissələri gizlət/göstər">Çıxarılmışlar: Açıq</button>
+          <button type="button" class="tool-btn" onclick="stepFontSize(-1)" title="Şrifti kiçilt">A-</button>
+          <button type="button" class="tool-btn" onclick="stepFontSize(1)" title="Şrifti böyüt">A+</button>
+          <button type="button" class="tool-btn" onclick="exportActiveDocWord()" title="Word (.doc) yüklə">Word</button>
+          <button type="button" class="tool-btn" onclick="printActiveDoc()" title="Çap / PDF">Çap / PDF</button>
+          <a class="tool-btn" id="btnOpenDocNewTab" href="#" target="_blank" rel="noopener noreferrer" title="Yeni vərəqdə aç">↗</a>
+        </div>
+      </div>
+
+      <div class="card reader-header-card" id="readerHeaderBlock"></div>
+
+      <div id="tabPanelText">
+        <article id="docSheet" class="doc-sheet font-serif"></article>
+      </div>
+
+      <div id="tabPanelRequisites" class="reader-subpanel hidden">
+        <div class="card" style="overflow:hidden;">
+          <div class="card-header">
+            <h2>Sənədin Rekvizitləri</h2>
+            <button type="button" id="btnReqEdit" class="btn btn-secondary btn-sm hidden" onclick="editActiveDocument()">Redaktə et</button>
+          </div>
+          <div id="requisitesBody"></div>
+        </div>
+      </div>
+
+      <div id="tabPanelRelated" class="reader-subpanel hidden">
+        <div class="card" style="padding:20px;" id="relatedBody"></div>
+      </div>
+
+      <div id="tabPanelAttachments" class="reader-subpanel hidden">
+        <div class="card" style="padding:20px;" id="attachmentsBody"></div>
+      </div>
+
+      <div id="mobileInDocSearchBar" class="mobile-reader-search-bar no-print">
+        <input type="text" id="mobInDocSearchInput" aria-label="Mətndə axtar" oninput="syncInDocSearch('mob')" onkeydown="if(event.key==='Enter'){event.preventDefault(); jumpInDocMatch(1);}" />
+        <span class="match-counter" id="mobInDocMatchCount">0/0</span>
+        <button type="button" class="icon-btn" style="width:32px; height:32px;" onclick="jumpInDocMatch(-1)">▲</button>
+        <button type="button" class="icon-btn" style="width:32px; height:32px;" onclick="jumpInDocMatch(1)">▼</button>
+        <button type="button" class="icon-btn" style="width:32px; height:32px;" onclick="toggleMobileInDocSearch(false)">✕</button>
+      </div>
+
+      <div class="mobile-reader-dock no-print">
+        <button type="button" class="dock-btn" id="btnMobDockSearch" onclick="toggleMobileInDocSearch()">🔍 Axtar</button>
+        <button type="button" class="dock-btn" id="btnMobDockStrikes" onclick="toggleStrikeVisibility()">Xəttli</button>
+        <button type="button" class="dock-btn" onclick="stepFontSize(-1)">A-</button>
+        <button type="button" class="dock-btn" onclick="stepFontSize(1)">A+</button>
+        <button type="button" class="dock-btn" onclick="exportActiveDocWord()">Word</button>
+        <button type="button" class="dock-btn" onclick="printActiveDoc()">PDF</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer no-print">
+    © 2026 Azərbaycan Respublikası Dövlət Statistika Komitəsi • HÜQUQİ AKTLAR REYESTRİ • akt.stat.gov.az
+  </footer>
+
+  <!-- =====================================================================
+       MODALLAR
+  ====================================================================== -->
+
+  <!-- 1. Tənzimləmələr Modalı -->
+  <div id="settingsModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>⚙ Tənzimləmələr</h3>
+        <button type="button" class="modal-close" onclick="closeModal('settingsModal')">✕</button>
+      </div>
+      <div class="modal-body form-stack">
+        <div class="field">
+          <label>Axtarış nəticələrinin açılması (masaüstü)</label>
+          <div class="check-row">
+            <label class="check-pill"><input type="radio" name="setResultsOpenMode" value="same" /><span>Eyni səhifədə</span></label>
+            <label class="check-pill"><input type="radio" name="setResultsOpenMode" value="newtab" /><span>Yeni vərəqdə</span></label>
+            <label class="check-pill"><input type="radio" name="setResultsOpenMode" value="newwindow" /><span>Yeni pəncərədə</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Sənədin açılması (masaüstü)</label>
+          <div class="check-row">
+            <label class="check-pill"><input type="radio" name="setDocOpenMode" value="same" /><span>Eyni səhifədə</span></label>
+            <label class="check-pill"><input type="radio" name="setDocOpenMode" value="newtab" /><span>Yeni vərəqdə</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Oxu şrifti</label>
+          <div class="check-row">
+            <label class="check-pill"><input type="radio" name="setFontFamily" value="serif" /><span>Times New Roman</span></label>
+            <label class="check-pill"><input type="radio" name="setFontFamily" value="sans" /><span>Sans-serif</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Çıxarılmış hissələr (susmaya görə)</label>
+          <div class="check-row">
+            <label class="check-pill"><input type="radio" name="setStrikeDefault" value="show" /><span>Xəttli göstər</span></label>
+            <label class="check-pill"><input type="radio" name="setStrikeDefault" value="hide" /><span>Gizlət</span></label>
+          </div>
+        </div>
+
+        <div style="padding:12px 14px; background:var(--slate-50); border:1px solid var(--slate-200); border-radius:8px; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-size:12.5px; font-weight:700; color:var(--navy-900);">Oflayn baza və mobil tətbiq</div>
+          <div id="settingsSyncInfo" style="font-size:12.5px; color:var(--slate-600);">—</div>
+          <div class="btn-group">
+            <button type="button" class="btn btn-secondary btn-sm" onclick="closeModal('settingsModal'); syncFromServerJson(true)">Server bazasını yenilə</button>
+            <button type="button" id="btnPwaInstallSet" class="btn btn-neutral btn-sm hidden" onclick="closeModal('settingsModal'); triggerPwaInstall()">Ana ekrana əlavə et</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-neutral btn-sm" onclick="closeModal('settingsModal')">Ləğv et</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="saveSettings()">Yadda saxla</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Admin Girişi Modalı -->
+  <div id="loginModal" class="modal-backdrop hidden">
+    <form class="modal-box" style="max-width:410px;" onsubmit="handleAdminLogin(event)">
+      <div class="modal-header">
+        <h3>Admin girişi</h3>
+        <button type="button" class="modal-close" onclick="closeModal('loginModal')">✕</button>
+      </div>
+      <div class="modal-body form-stack">
+        <div class="field">
+          <label for="adminPassInput">İnzibatçı şifrəsi</label>
+          <input type="password" id="adminPassInput" required />
+          <small style="color:var(--slate-500);">İlkin şifrə: <strong>admin123</strong></small>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-neutral btn-sm" onclick="closeModal('loginModal')">Ləğv et</button>
+        <button type="submit" class="btn btn-primary btn-sm">Daxil ol</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- 3. Admin İdarəetmə Modalı (4 Vərəqli) -->
+  <div id="adminModal" class="modal-backdrop hidden">
+    <div class="modal-box modal-lg">
+      <div class="modal-header">
+        <h3>İdarəetmə Paneli</h3>
+        <button type="button" class="modal-close" onclick="closeModal('adminModal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="admin-tabs">
+          <button type="button" class="btn btn-sm btn-primary" data-admintab="import" onclick="switchAdminTab('import')">İdxal / İxrac</button>
+          <button type="button" class="btn btn-sm btn-neutral" data-admintab="editor" onclick="switchAdminTab('editor')">Yeni sənəd / Redaktə</button>
+          <button type="button" class="btn btn-sm btn-neutral" data-admintab="departments" onclick="switchAdminTab('departments')">Məsul şöbələr</button>
+          <button type="button" class="btn btn-sm btn-neutral" data-admintab="bulk" onclick="switchAdminTab('bulk')">Toplu şöbə təyini</button>
+        </div>
+
+        <div id="adminPanelImport" class="form-stack">
+          <div style="padding:16px; background:var(--slate-50); border:1px solid var(--slate-200); border-radius:10px;">
+            <h4 style="margin:0 0 6px; color:var(--navy-900);">JSON Baza İdxalı və Server Sinxronizasiyası</h4>
+            <p style="margin:0 0 12px; font-size:13px; color:var(--slate-600);">
+              Həm hissə-hissə sıxılmış <code>data/baza-manifest.json</code>, həm də tək <code>akt-baza-v3.json</code> faylını dəstəkləyir. Lokal təyin edilmiş şöbələr və qoşmalar qorunur.
+            </p>
+            <div class="btn-group">
+              <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('jsonFileInput').click()">Fayldan JSON İdxal et</button>
+              <button type="button" class="btn btn-teal btn-sm" onclick="closeModal('adminModal'); syncFromServerJson(true)">Serverdən yenilə</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="exportFullJson()">Bazanı JSON İxrac et</button>
+              <button type="button" class="btn btn-danger btn-sm" onclick="requestClearDatabase()">Bazanı təmizlə</button>
+            </div>
+            <div id="importProgressBox" class="hidden" style="margin-top:14px;">
+              <div style="display:flex; justify-content:space-between; font-size:12.5px; font-weight:700; color:var(--navy-900);">
+                <span id="importProgressLabel">Yüklənir...</span>
+                <span id="importProgressPct">0%</span>
+              </div>
+              <div class="progress-wrap"><div class="progress-fill" id="importProgressFill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="adminPanelEditor" class="hidden">
+          <form id="docEditorForm" class="form-stack" onsubmit="handleDocEditorSubmit(event)">
+            <input type="hidden" id="edId" />
+            <div class="field">
+              <label for="edTitle">Aktın tam adı *</label>
+              <input type="text" id="edTitle" required />
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field">
+                <label for="edType">Aktın növü</label>
+                <select id="edType">
+                  <option value="Kollegiya Qərarı">Kollegiya Qərarı</option>
+                  <option value="Qərar">Qərar</option>
+                  <option value="Sərəncam">Sərəncam</option>
+                  <option value="Əmr">Əmr</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="edRole">Aktın rolu</label>
+                <select id="edRole">
+                  <option value="Əsas qərar">Əsas sənəd</option>
+                  <option value="Dəyişiklik qərarı">Dəyişiklik</option>
+                  <option value="Ləğvetmə qərarı">Ləğv</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="edStatus">Status</label>
+                <select id="edStatus">
+                  <option value="Qüvvədədir">Qüvvədədir</option>
+                  <option value="Qüvvəyə minməyib">Qüvvəyə minməyib</option>
+                  <option value="Ləğv olunub">Ləğv olunub</option>
+                  <option value="Qüvvədən düşmüşdür">Qüvvədən düşmüşdür</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field">
+                <label for="edNumber">Aktın nömrəsi</label>
+                <input type="text" id="edNumber" />
+              </div>
+              <div class="field">
+                <label for="edDate">Qəbul tarixi</label>
+                <input type="date" id="edDate" />
+              </div>
+              <div class="field">
+                <label for="edEffectiveDate">Qüvvəyə minmə tarixi</label>
+                <input type="date" id="edEffectiveDate" />
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field">
+                <label for="edHadrNumber">HADR qeydiyyat nömrəsi</label>
+                <input type="text" id="edHadrNumber" />
+              </div>
+              <div class="field">
+                <label for="edHadrDate">HADR qeydiyyat tarixi</label>
+                <input type="date" id="edHadrDate" />
+              </div>
+              <div class="field">
+                <label for="edLifecycle">Həyat dövrü mərhələsi</label>
+                <select id="edLifecycle">
+                  <option value="İmzalandı">İmzalandı</option>
+                  <option value="Ədliyyəyə göndərildi">Ədliyyəyə göndərildi</option>
+                  <option value="HADR qeydiyyatı">HADR qeydiyyatı</option>
+                  <option value="e-qanun.az-da dərc edildi">e-qanun.az-da dərc edildi</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="edDepartment">Məsul şöbə</label>
+                <input type="text" id="edDepartment" list="deptDatalist" />
+                <datalist id="deptDatalist"></datalist>
+              </div>
+              <div class="field">
+                <label for="edParentRefs">Əlaqəli akt ID-ləri (vergüllə)</label>
+                <input type="text" id="edParentRefs" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="edSourceUrl">e-qanun.az keçidi</label>
+              <input type="url" id="edSourceUrl" />
+            </div>
+
+            <div class="field">
+              <label for="edHtml">Sənədin mətni (HTML və ya düz mətn) *</label>
+              <textarea id="edHtml" required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="edFiles">Qoşma fayllar (PDF, Word, Excel)</label>
+              <input type="file" id="edFiles" multiple onchange="handleEditorFileSelect(event)" />
+              <div id="edFilesList" class="form-stack" style="gap:6px; margin-top:6px;"></div>
+            </div>
+
+            <div class="btn-bar">
+              <button type="button" class="btn btn-neutral btn-sm" onclick="resetDocEditor()">Təmizlə</button>
+              <button type="submit" class="btn btn-primary btn-sm">Yadda saxla</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="adminPanelDepartments" class="hidden form-stack">
+          <div class="field">
+            <label for="newDeptInput">Yeni şöbə əlavə et (DSK strukturuna uyğun)</label>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <input type="text" id="newDeptInput" style="flex:1;" onkeydown="if(event.key==='Enter'){event.preventDefault(); addManagedDepartment();}" />
+              <button type="button" class="btn btn-primary btn-sm" onclick="addManagedDepartment()">+ Əlavə et</button>
+            </div>
+          </div>
+          <div id="managedDeptsList" class="form-stack" style="gap:7px;"></div>
+        </div>
+
+        <div id="adminPanelBulk" class="hidden form-stack">
+          <div class="field">
+            <label for="bulkKeyword">Açar sözə görə aktları tap</label>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <input type="text" id="bulkKeyword" style="flex:1;" oninput="previewBulkDepartment()" />
+              <button type="button" class="btn btn-secondary btn-sm" onclick="previewBulkDepartment()">Önizlə</button>
+            </div>
+          </div>
+
+          <div id="bulkPreviewBox" style="padding:12px 14px; background:var(--slate-50); border:1px solid var(--slate-200); border-radius:8px; font-size:13px; color:var(--slate-700);">
+            Açar söz daxil edin ki, uyğun aktların sayı və nümunələri görünsün.
+          </div>
+
+          <div class="field">
+            <label for="bulkDeptName">Təyin ediləcək Məsul şöbə</label>
+            <input type="text" id="bulkDeptName" list="deptDatalist" />
+          </div>
+
+          <div class="btn-bar">
+            <button type="button" class="btn btn-primary btn-sm" onclick="applyBulkDepartment()">Uyğun aktlara tətbiq et</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-neutral btn-sm" onclick="closeModal('adminModal')">Bağla</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Qanunvericilik / Əsasnamələr Modalı -->
+  <div id="refModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="refModalTitle">Qanunvericilik</h3>
+        <button type="button" class="modal-close" onclick="closeModal('refModal')">✕</button>
+      </div>
+      <div class="modal-body form-stack">
+        <div id="refModalList" class="form-stack" style="gap:8px;"></div>
+        <div id="refAdminAddBox" class="hidden" style="margin-top:10px; padding-top:12px; border-top:1px solid var(--slate-200);">
+          <strong style="font-size:13px; color:var(--navy-900);">Yeni keçid əlavə et (Admin)</strong>
+          <div class="form-stack" style="gap:8px; margin-top:8px;">
+            <input type="text" id="refNewTitle" aria-label="Aktın adı" />
+            <input type="url" id="refNewUrl" aria-label="Keçid ünvanı" />
+            <button type="button" class="btn btn-primary btn-sm" onclick="addRefLink()">Əlavə et</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-neutral btn-sm" onclick="closeModal('refModal')">Bağla</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. iOS (iPhone / iPad) Quraşdırma Təlimatı Modalı -->
+  <div id="iosInstallModal" class="modal-backdrop hidden">
+    <div class="modal-box" style="max-width:430px;">
+      <div class="modal-header">
+        <h3>iPhone / iPad üçün quraşdırma</h3>
+        <button type="button" class="modal-close" onclick="closeModal('iosInstallModal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <ol class="ios-step-list">
+          <li>Bu səhifənin <strong>Safari</strong> brauzerində açıq olduğuna əmin olun.</li>
+          <li>Ekranın aşağısındakı <strong>Paylaş (↑)</strong> düyməsinə toxunun.</li>
+          <li>Açılan siyahıdan <strong>«Ana Ekrana Əlavə Et» (Add to Home Screen)</strong> seçin və sağ yuxarıdan <strong>«Əlavə et»</strong> sıxın.</li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-sm" onclick="closeModal('iosInstallModal')">Aydındır</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Təsdiq Modalı -->
+  <div id="confirmModal" class="modal-backdrop hidden">
+    <div class="modal-box" style="max-width:410px;">
+      <div class="modal-header">
+        <h3 id="confirmTitle">Təsdiq tələb olunur</h3>
+        <button type="button" class="modal-close" onclick="closeModal('confirmModal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirmMessage" style="margin:0; font-size:13.5px; color:var(--slate-700);"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-neutral btn-sm" onclick="closeModal('confirmModal')">Ləğv et</button>
+        <button type="button" id="confirmOkBtn" class="btn btn-danger btn-sm">Təsdiq et</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastBox" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =====================================================================
+       SABİTLƏR, NORMALİZASİYA VƏ AZƏRBAYCAN ƏLİFBASI KÖMƏKÇİSİ
+    ===================================================================== */
+    const DB_NAME = 'akt_stat_gov_az_v3';
+    const DB_VERSION = 1;
+    const STORE_NAME = 'documents';
+    const LS_SETTINGS_KEY = 'akt_v3_settings';
+    const LS_CLEARED_KEY = 'akt_v3_cleared';
+    const LS_REFS_KEY = 'akt_v3_refs';
+    const LS_DEPTS_KEY = 'akt_v3_departments';
+    const LS_SYNC_SIG_KEY = 'akt_v3_auto_sync_sig';
+    const LS_SYNC_TIME_KEY = 'akt_v3_auto_sync_time';
+    const SS_ADMIN_KEY = 'akt_v3_admin';
+    const SERVER_MANIFEST_URL = './data/baza-manifest.json';
+    const SERVER_JSON_URL = './akt-baza-v3.json';
+
+    function azLower(str) {
+      return String(str || '')
+        .replace(/İ/g, 'i')
+        .replace(/I/g, 'ı')
+        .toLocaleLowerCase('az');
+    }
+
+    function normalizeTypeLabel(rawType) {
+      const t = azLower(String(rawType || '').trim());
+      if (t.includes('kollegiya')) return 'Kollegiya Qərarı';
+      if (t.includes('sərəncam')) return 'Sərəncam';
+      if (t.includes('əmr')) return 'Əmr';
+      if (t.includes('qərar') || t === '') return 'Qərar';
+      return String(rawType || 'Qərar').trim();
+    }
+
+    function normalizeRoleKey(doc) {
+      const r = azLower(doc.actRole || '');
+      if (r.includes('dəyişiklik')) return 'amend';
+      if (r.includes('ləğv')) return 'repeal';
+      if (r.includes('əsas')) return 'main';
+      return doc.isMain === false ? 'amend' : 'main';
+    }
+
+    function roleKeyToDisplay(roleKey) {
+      if (roleKey === 'amend') return 'Dəyişiklik';
+      if (roleKey === 'repeal') return 'Ləğv';
+      return 'Əsas sənəd';
+    }
+
+    function isRepealedStatus(status) {
+      const s = azLower(status);
+      return s.includes('ləğv') || s.includes('qüvvədən düş');
+    }
+
+    function isStandaloneMode() {
+      return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    }
+
+    function isIosDevice() {
+      return /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    }
+
+    function isMobileOrStandalone() {
+      return isStandaloneMode() || window.innerWidth <= 768;
+    }
+
+    const DEFAULT_REFS = {
+      legislation: [
+        { title: '“Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanunu', url: 'https://e-qanun.az/framework/9289' },
+        { title: '“Normativ hüquqi aktlar haqqında” Konstitusiya Qanunu', url: 'https://e-qanun.az/framework/21300' },
+        { title: 'Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsi', url: 'https://e-qanun.az/framework/46960' }
+      ],
+      charters: [
+        { title: 'Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə (Fərman № 115)', url: 'https://e-qanun.az/framework/18040' },
+        { title: 'Dövlət Statistika Komitəsinin Kollegiyası haqqında Əsasnamə', url: 'https://e-qanun.az/' }
+      ]
+    };
+
+    const SAMPLE_DOCS = [
+      {
+        id: 'eqanun-58102',
+        eqanunId: '58102',
+        title: '“İşləyən və təxsis (bron) edilmiş hərbi vəzifəlilərin sayı haqqında” 6 №-li illik statistika hesabatı forması və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə',
+        type: 'Kollegiya qərarı',
+        actRole: 'Əsas qərar',
+        isMain: true,
+        number: '51/01',
+        date: '2018-12-11',
+        effectiveDate: '2018-12-28',
+        hadrNumber: '15201812110051',
+        hadrDate: '2018-12-27',
+        classCodes: ['100.060.030'],
+        department: 'Əmək statistikası şöbəsi',
+        status: 'Qüvvədədir',
+        lifecycleStage: 'e-qanun.az-da dərc edildi',
+        sourceUrl: 'https://e-qanun.az/framework/58102',
+        htmlUrl: '',
+        html: `
+          <p style="text-align:center;font-weight:700;">AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ</p>
+          <p style="text-align:center;font-weight:700;">Q Ə R A R</p>
+          <p style="text-align:center;">№ 51/01 &nbsp;&nbsp;&nbsp; Bakı şəhəri, 11 dekabr 2018-ci il</p>
+          <p style="text-indent:28px;">Azərbaycan Respublikası Prezidentinin <a href="https://e-qanun.az/framework/18040" data-eqanun-id="18040">2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı</a> ilə təsdiq edilmiş Əsasnaməni rəhbər tutaraq qərara alır:</p>
+          <p style="text-indent:28px;">1. “İşləyən və təxsis (bron) edilmiş hərbi vəzifəlilərin sayı haqqında” 6 №-li illik rəsmi statistika hesabatı forması təsdiq edilsin (əlavə olunur).</p>
+          <p style="text-indent:28px;"><del data-strike="true">2. Hesabatlar yalnız kağız daşıyıcıda poçt vasitəsilə təqdim edilir.</del> <em>(<a href="https://e-qanun.az/framework/62973" data-eqanun-id="62973">17 noyabr 2026-cı il tarixli 3-34/3-2-28/2026 nömrəli Qərarla</a> çıxarılmışdır)</em></p>
+          <p style="text-indent:28px;">3. Respondentlər hesabatı elektron kabinet vasitəsilə gücləndirilmiş elektron imza ilə təqdim edirlər.</p>
+          <table>
+            <thead>
+              <tr><th>Sətrin №-si</th><th>Göstəricinin adı</th><th>Cəmi (nəfər)</th><th>O cümlədən qadınlar</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>01</td><td>İşləyənlərin siyahı sayı</td><td>120</td><td>48</td></tr>
+              <tr><td>02</td><td>Təxsis (bron) edilmiş hərbi vəzifəlilər</td><td>18</td><td>2</td></tr>
+            </tbody>
+          </table>
+        `,
+        text: 'AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ QƏRAR № 51/01 İşləyən və təxsis (bron) edilmiş hərbi vəzifəlilərin sayı haqqında 6 №-li illik statistika hesabatı forması təsdiq edilsin.',
+        referencedIds: ['18040', '62973'],
+        relatedDocs: [],
+        attachments: []
+      },
+      {
+        id: 'eqanun-62973',
+        eqanunId: '62973',
+        title: '“İşləyən və təxsis (bron) edilmiş hərbi vəzifəlilərin sayı haqqında” 6 №-li illik statistika hesabatı forması barədə 2018-ci il 11 dekabr tarixli 51/01 nömrəli qərarında dəyişiklik edilməsi haqqında',
+        type: 'Kollegiya qərarı',
+        actRole: 'Dəyişiklik qərarı',
+        isMain: false,
+        number: '3-34/3-2-28/2026',
+        date: '2026-11-17',
+        effectiveDate: '2026-12-02',
+        hadrNumber: '15202611173228',
+        hadrDate: '2026-12-01',
+        classCodes: ['100.060.030'],
+        department: 'Əmək statistikası şöbəsi',
+        status: 'Qüvvədədir',
+        lifecycleStage: 'e-qanun.az-da dərc edildi',
+        sourceUrl: 'https://e-qanun.az/framework/62973',
+        htmlUrl: '',
+        html: `
+          <p style="text-align:center;font-weight:700;">AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ</p>
+          <p style="text-align:center;font-weight:700;">Q Ə R A R</p>
+          <p style="text-align:center;">№ 3-34/3-2-28/2026 &nbsp;&nbsp;&nbsp; Bakı şəhəri, 17 noyabr 2026-cı il</p>
+          <p style="text-indent:28px;">Azərbaycan Respublikası Dövlət Statistika Komitəsinin <a href="https://e-qanun.az/framework/58102" data-eqanun-id="58102">2018-ci il 11 dekabr tarixli 51/01 nömrəli qərarında</a> aşağıdakı dəyişiklik edilsin:</p>
+          <p style="text-indent:28px;">1. Həmin Qərarın 2-ci bəndi ləğv edilsin və elektron təqdimat qaydası məcburi müəyyən edilsin.</p>
+          <p style="text-indent:28px;">2. Bu Qərar Hüquqi Aktların Dövlət Reyestrində dərc edildiyi gündən qüvvəyə minir.</p>
+        `,
+        text: 'AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ QƏRAR № 3-34/3-2-28/2026 2018-ci il 11 dekabr tarixli 51/01 nömrəli qərarında dəyişiklik edilməsi haqqında.',
+        referencedIds: ['58102'],
+        relatedDocs: [],
+        attachments: []
+      }
+    ];
+
+    /* =====================================================================
+       VƏZİYYƏT (STATE)
+    ===================================================================== */
+    let dbInstance = null;
+    let dbReadyPromise = null;
+    let docsIndex = [];
+    let eqanunIdToDocId = new Map();
+    let managedDepartments = [];
+
+    let currentSearchCriteria = null;
+    let baseResults = [];
+    let filteredResults = [];
+    let resQuickHadrOnly = false;
+    let resQuickMainOnly = false;
+    let resultsSortField = 'date';
+    let resultsSortDir = 'desc';
+    let resultsPage = 1;
+    let resultsPageSize = 25;
+
+    let activeDoc = null;
+    let docHistory = [];
+    let lastResultsHash = '';
+    let isAdmin = false;
+    let hideStrikes = false;
+    let currentFontPx = 16;
+    let inDocMarks = [];
+    let inDocCurrentIdx = -1;
+    let editorTempAttachments = [];
+    let currentRefKey = 'legislation';
+    let refLinks = JSON.parse(JSON.stringify(DEFAULT_REFS));
+    let deferredInstallPrompt = null;
+    let isSyncingNow = false;
+
+    let settings = {
+      resultsOpenMode: 'same',
+      docOpenMode: 'same',
+      fontFamily: 'serif',
+      strikeDefault: 'show'
+    };
+
+    /* =====================================================================
+       INDEXEDDB QATI (AŞAĞI RAM SƏRFİYYATLI KURSOR + HİSSƏVİ YAZILIŞ)
+    ===================================================================== */
+    function openDB() {
+      return new Promise((resolve, reject) => {
+        if (!('indexedDB' in window)) {
+          reject(new Error('Brauzer IndexedDB dəstəkləmir.'));
+          return;
+        }
+        const req = indexedDB.open(DB_NAME, DB_VERSION);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            db.createObjectStore(STORE_NAME, { keyPath: 'id' });
+          }
+        };
+        req.onsuccess = (e) => { dbInstance = e.target.result; resolve(dbInstance); };
+        req.onerror = () => reject(req.error || new Error('IndexedDB açılmadı'));
+      });
+    }
+
+    async function getAllDocsFull() {
+      const db = dbInstance || await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readonly');
+        const req = tx.objectStore(STORE_NAME).getAll();
+        req.onsuccess = () => resolve(req.result || []);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function getDocById(id) {
+      const db = dbInstance || await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readonly');
+        const req = tx.objectStore(STORE_NAME).get(id);
+        req.onsuccess = () => resolve(req.result || null);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function putDocFull(doc) {
+      const db = dbInstance || await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        tx.objectStore(STORE_NAME).put(doc);
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+
+    async function putDocsBatch(docsArray, clearFirst = false, onProgress = null) {
+      const db = dbInstance || await openDB();
+      if (clearFirst) {
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE_NAME, 'readwrite');
+          tx.objectStore(STORE_NAME).clear();
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      }
+      const chunkSize = 50;
+      for (let i = 0; i < docsArray.length; i += chunkSize) {
+        const slice = docsArray.slice(i, i + chunkSize);
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE_NAME, 'readwrite');
+          const store = tx.objectStore(STORE_NAME);
+          for (const d of slice) store.put(d);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+        if (onProgress) onProgress(Math.min(i + slice.length, docsArray.length), docsArray.length);
+        await new Promise(r => setTimeout(r, 0));
+      }
+    }
+
+    // Yaddaşa 155 MB HTML-i birdəfəyə yükləmədən, kursorla yüngül axtarış indeksi qurur
+    async function loadIndexViaCursor() {
+      const db = dbInstance || await openDB();
+      return new Promise((resolve, reject) => {
+        const list = [];
+        const eqMap = new Map();
+        const tx = db.transaction(STORE_NAME, 'readonly');
+        const req = tx.objectStore(STORE_NAME).openCursor();
+        req.onsuccess = (e) => {
+          const cursor = e.target.result;
+          if (cursor) {
+            const entry = toIndexEntry(cursor.value);
+            list.push(entry);
+            if (entry.eqanunId) eqMap.set(entry.eqanunId, entry.id);
+            cursor.continue();
+          } else {
+            docsIndex = list;
+            eqanunIdToDocId = eqMap;
+            document.getElementById('headerCountBadge').textContent = `Bazadakı sənəd: ${docsIndex.length}`;
+            document.getElementById('mobileCountBadge').textContent = String(docsIndex.length);
+            refreshDepartmentControls();
+            resolve(list.length);
+          }
+        };
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    // Həm sıxılmış (.json.gz), həm də adi (.json) faylları avtomatik tanıyıb oxuyur
+    async function fetchMaybeGzipJson(url) {
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (!res.ok) throw new Error(`HTTP ${res.status} (${url})`);
+      const buf = await res.arrayBuffer();
+      const bytes = new Uint8Array(buf);
+      const isGzip = bytes.length >= 2 && bytes[0] === 0x1f && bytes[1] === 0x8b;
+      if (isGzip) {
+        if (typeof DecompressionStream === 'undefined') {
+          throw new Error('Brauzer gzip açmanı (DecompressionStream) dəstəkləmir.');
+        }
+        const stream = new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'));
+        const text = await new Response(stream).text();
+        return JSON.parse(text);
+      }
+      const text = new TextDecoder('utf-8').decode(buf);
+      return JSON.parse(text);
+    }
+
+    // Hər hissəni birbaşa IndexedDB-yə yazır (bütün bazanı RAM-da saxlamadan)
+    async function mergeChunkDirectToDb(incomingChunk) {
+      const db = dbInstance || await openDB();
+      const genericDepts = new Set(['', 'ümumi / dsk', 'ümumi', 'dsk']);
+      let added = 0;
+      let updated = 0;
+
+      await new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        const store = tx.objectStore(STORE_NAME);
+        let idx = 0;
+
+        function next() {
+          if (idx >= incomingChunk.length) return;
+          const item = incomingChunk[idx++];
+          if (!item || typeof item !== 'object') { next(); return; }
+
+          const eqId = String(item.eqanunId || '').trim() ||
+            ((String(item.sourceUrl || '').match(/\/framework\/(\d+)/) || [])[1] || '');
+          const rawId = String(item.id || (eqId ? `eqanun-${eqId}` : `imp-${Date.now()}-${idx}`)).trim();
+
+          const getReq = store.get(rawId);
+          getReq.onsuccess = () => {
+            const match = getReq.result;
+            let finalDoc;
+            if (match) {
+              const keepDept = !genericDepts.has(azLower(match.department)) ? match.department : (item.department || '');
+              const keepAtts = Array.isArray(match.attachments) && match.attachments.length
+                ? match.attachments
+                : (Array.isArray(item.attachments) ? item.attachments : []);
+              const keepLifecycle = match.lifecycleStage || item.lifecycleStage || (item.sourceUrl ? 'e-qanun.az-da dərc edildi' : 'İmzalandı');
+              finalDoc = Object.assign({}, match, item, {
+                id: match.id,
+                eqanunId: eqId || match.eqanunId || '',
+                department: keepDept,
+                attachments: keepAtts,
+                lifecycleStage: keepLifecycle
+              });
+              updated++;
+            } else {
+              finalDoc = {
+                id: rawId,
+                eqanunId: eqId,
+                title: String(item.title || 'Adsız sənəd').trim(),
+                type: item.type || 'Kollegiya Qərarı',
+                actRole: item.actRole || (item.isMain === false ? 'Dəyişiklik qərarı' : 'Əsas qərar'),
+                isMain: item.isMain !== undefined ? Boolean(item.isMain) : (item.actRole !== 'Dəyişiklik qərarı' && item.actRole !== 'Ləğvetmə qərarı'),
+                number: String(item.number || '').trim(),
+                date: String(item.date || '').trim(),
+                effectiveDate: String(item.effectiveDate || '').trim(),
+                hadrNumber: String(item.hadrNumber || '').trim(),
+                hadrDate: String(item.hadrDate || '').trim(),
+                classCodes: Array.isArray(item.classCodes) ? item.classCodes : [],
+                department: String(item.department || '').trim(),
+                status: String(item.status || 'Qüvvədədir').trim(),
+                lifecycleStage: item.lifecycleStage || (item.sourceUrl ? 'e-qanun.az-da dərc edildi' : 'İmzalandı'),
+                sourceUrl: String(item.sourceUrl || '').trim(),
+                htmlUrl: String(item.htmlUrl || '').trim(),
+                html: String(item.html || ''),
+                text: String(item.text || item.title || ''),
+                referencedIds: Array.isArray(item.referencedIds) ? item.referencedIds.map(String) : [],
+                relatedDocs: Array.isArray(item.relatedDocs) ? item.relatedDocs : [],
+                attachments: Array.isArray(item.attachments) ? item.attachments : []
+              };
+              added++;
+            }
+            const putReq = store.put(finalDoc);
+            putReq.onsuccess = () => next();
+            putReq.onerror = () => next();
+          };
+          getReq.onerror = () => next();
+        }
+
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+        next();
+      });
+
+      return { added, updated };
+    }
+
+    function toIndexEntry(doc) {
+      const normType = normalizeTypeLabel(doc.type);
+      const roleKey = normalizeRoleKey(doc);
+      return {
+        id: doc.id,
+        eqanunId: String(doc.eqanunId || ''),
+        title: doc.title || 'Adsız sənəd',
+        type: normType,
+        rawType: doc.type || normType,
+        actRole: doc.actRole || (roleKey === 'amend' ? 'Dəyişiklik qərarı' : roleKey === 'repeal' ? 'Ləğvetmə qərarı' : 'Əsas qərar'),
+        roleKey,
+        isMain: roleKey === 'main',
+        number: String(doc.number || '').trim(),
+        date: String(doc.date || '').trim(),
+        effectiveDate: String(doc.effectiveDate || '').trim(),
+        hadrNumber: String(doc.hadrNumber || '').trim(),
+        hadrDate: String(doc.hadrDate || '').trim(),
+        department: String(doc.department || '').trim(),
+        status: String(doc.status || 'Qüvvədədir').trim(),
+        sourceUrl: String(doc.sourceUrl || '').trim(),
+        _titleLower: azLower(doc.title || ''),
+        _numLower: azLower(doc.number || ''),
+        _hadrLower: azLower(doc.hadrNumber || ''),
+        _textLower: azLower(doc.text || '')
+      };
+    }
+
+    function rebuildMemoryIndex(fullDocs) {
+      docsIndex = fullDocs.map(toIndexEntry);
+      eqanunIdToDocId = new Map();
+      for (const d of docsIndex) {
+        if (d.eqanunId) eqanunIdToDocId.set(d.eqanunId, d.id);
+      }
+      document.getElementById('headerCountBadge').textContent = `Bazadakı sənəd: ${docsIndex.length}`;
+      document.getElementById('mobileCountBadge').textContent = String(docsIndex.length);
+      refreshDepartmentControls();
+    }
+
+    function rebuildTwoWayRelations(fullDocs) {
+      const byEq = new Map();
+      for (const d of fullDocs) {
+        d.relatedDocs = [];
+        if (d.eqanunId) byEq.set(String(d.eqanunId), d);
+      }
+      for (const src of fullDocs) {
+        const refs = Array.isArray(src.referencedIds) ? src.referencedIds : [];
+        for (const rawTid of refs) {
+          const tid = String(rawTid || '').trim();
+          if (!tid || tid === String(src.eqanunId || '')) continue;
+          const target = byEq.get(tid);
+          if (!target) continue;
+          src.relatedDocs.push({
+            eqanunId: tid,
+            docId: target.id,
+            title: target.title,
+            number: target.number,
+            date: target.date,
+            status: target.status,
+            direction: 'references',
+            relationLabel: normalizeRoleKey(src) === 'main' ? 'Əlaqəli DSK aktı' : 'İstinad / Dəyişdirilən akt'
+          });
+          target.relatedDocs.push({
+            eqanunId: String(src.eqanunId || ''),
+            docId: src.id,
+            title: src.title,
+            number: src.number,
+            date: src.date,
+            status: src.status,
+            direction: 'referencedBy',
+            relationLabel: roleKeyToDisplay(normalizeRoleKey(src))
+          });
+        }
+      }
+      for (const d of fullDocs) {
+        const seen = new Set();
+        d.relatedDocs = d.relatedDocs.filter(r => {
+          const k = `${r.docId || r.eqanunId}__${r.direction}`;
+          if (seen.has(k)) return false;
+          seen.add(k);
+          return true;
+        });
+      }
+    }
+
+    /* =====================================================================
+       ORTAQ BAZA BİRLƏŞDİRMƏ VƏ AVTOMATİK SERVER SİNXRONİZASİYASI
+    ===================================================================== */
+    function normalizeUrl(u) {
+      return String(u || '').trim().replace(/\/+$/, '').toLowerCase();
+    }
+
+    async function mergeIncomingDocs(incoming, onProgress) {
+      const batchSize = 60;
+      let totalAdded = 0;
+      let totalUpdated = 0;
+      for (let i = 0; i < incoming.length; i += batchSize) {
+        const slice = incoming.slice(i, i + batchSize);
+        const res = await mergeChunkDirectToDb(slice);
+        totalAdded += res.added;
+        totalUpdated += res.updated;
+        const done = Math.min(i + slice.length, incoming.length);
+        const pct = 25 + Math.round((done / Math.max(incoming.length, 1)) * 70);
+        if (onProgress) onProgress(`Oflayn yaddaşa yazılır (${done} / ${incoming.length})...`, pct);
+        await new Promise(r => setTimeout(r, 0));
+      }
+      try { localStorage.removeItem(LS_CLEARED_KEY); } catch (err) {}
+      const totalCount = await loadIndexViaCursor();
+      return { added: totalAdded, updated: totalUpdated, total: totalCount };
+    }
+
+    function setSyncBanner(visible, text = '', pct = 0) {
+      const box = document.getElementById('syncBanner');
+      if (!box) return;
+      box.classList.toggle('hidden', !visible);
+      if (visible) {
+        document.getElementById('syncBannerText').textContent = text;
+        document.getElementById('syncBannerPct').textContent = `${pct}%`;
+        document.getElementById('syncBannerFill').style.width = `${pct}%`;
+      }
+    }
+
+    async function syncFromServerJson(forceManual = false) {
+      if (isSyncingNow) return;
+      if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
+        if (forceManual) showToast('Server sinxronizasiyası yalnız HTTPS/HTTP ünvanda işləyir.', true);
+        return;
+      }
+      if (!navigator.onLine) {
+        if (forceManual) showToast('İnternet bağlantısı yoxdur — oflayn bazadan işləyir.', true);
+        return;
+      }
+
+      isSyncingNow = true;
+      try {
+        const prevSig = localStorage.getItem(LS_SYNC_SIG_KEY) || '';
+        const needsBootstrap = docsIndex.length <= 2 && localStorage.getItem(LS_CLEARED_KEY) !== '1';
+
+        // 1-ci üsul (Tövsiyə olunan): Hissə-hissə sıxılmış baza (data/baza-manifest.json)
+        let manifest = null;
+        try {
+          const mRes = await fetch(SERVER_MANIFEST_URL, { cache: 'no-cache' });
+          if (mRes.ok) {
+            const parsedM = await mRes.json();
+            if (parsedM && Array.isArray(parsedM.chunks) && parsedM.chunks.length > 0) {
+              manifest = parsedM;
+            }
+          }
+        } catch (e) {}
+
+        if (manifest) {
+          const manifestSig = `v4|${manifest.version || ''}|${manifest.totalDocs || 0}`;
+          if (!forceManual && !needsBootstrap && manifestSig === prevSig) {
+            return;
+          }
+
+          const totalChunks = manifest.chunks.length;
+          let totalAdded = 0;
+          let totalUpdated = 0;
+          setSyncBanner(true, `Oflayn baza yüklənir (0 / ${totalChunks} hissə)...`, 4);
+
+          for (let i = 0; i < totalChunks; i++) {
+            const ch = manifest.chunks[i];
+            const chunkUrl = ch.file.startsWith('./') ? ch.file : `./${ch.file}`;
+            const pctStart = Math.round((i / totalChunks) * 92) + 4;
+            setSyncBanner(true, `Yüklənir: ${i + 1} / ${totalChunks} hissə...`, pctStart);
+
+            const chunkDocs = await fetchMaybeGzipJson(chunkUrl);
+            if (Array.isArray(chunkDocs) && chunkDocs.length > 0) {
+              const resStats = await mergeChunkDirectToDb(chunkDocs);
+              totalAdded += resStats.added;
+              totalUpdated += resStats.updated;
+            }
+            await new Promise(r => setTimeout(r, 15));
+          }
+
+          setSyncBanner(true, 'Axtarış indeksi yenilənir...', 97);
+          try {
+            localStorage.removeItem(LS_CLEARED_KEY);
+            localStorage.setItem(LS_SYNC_SIG_KEY, manifestSig);
+            localStorage.setItem(LS_SYNC_TIME_KEY, new Date().toISOString());
+          } catch (e) {}
+
+          const finalCount = await loadIndexViaCursor();
+          setSyncBanner(false);
+          showToast(`Oflayn baza hazırdır: ${finalCount} sənəd (${totalAdded} yeni, ${totalUpdated} yeniləndi).`);
+
+          if (!document.getElementById('viewResults').classList.contains('hidden') && currentSearchCriteria) {
+            runResultsFromCriteria(currentSearchCriteria);
+          }
+          return;
+        }
+
+        // 2-ci üsul (Ehtiyat): Tək akt-baza-v3.json faylı
+        let headSig = '';
+        try {
+          const headRes = await fetch(SERVER_JSON_URL, { method: 'HEAD', cache: 'no-cache' });
+          if (!headRes.ok) {
+            if (forceManual) showToast('Serverdə baza faylı (data/baza-manifest.json və ya akt-baza-v3.json) tapılmadı.', true);
+            return;
+          }
+          const etag = headRes.headers.get('etag') || '';
+          const lm = headRes.headers.get('last-modified') || '';
+          const cl = headRes.headers.get('content-length') || '';
+          headSig = [etag, lm, cl].filter(Boolean).join('|');
+        } catch (e) {}
+
+        if (!forceManual && !needsBootstrap) {
+          if (!headSig || headSig === prevSig) return;
+        }
+
+        setSyncBanner(true, 'akt-baza-v3.json serverdən yüklənir...', 12);
+        const res = await fetch(SERVER_JSON_URL, { cache: 'no-cache' });
+        if (!res.ok) {
+          setSyncBanner(false);
+          if (forceManual) showToast('Baza faylı yüklənə bilmədi (HTTP ' + res.status + ').', true);
+          return;
+        }
+
+        const parsed = await res.json();
+        const incoming = Array.isArray(parsed)
+          ? parsed
+          : (parsed && Array.isArray(parsed.documents) ? parsed.documents : null);
+
+        if (!incoming || incoming.length === 0) {
+          setSyncBanner(false);
+          if (forceManual) showToast('Server faylında sənəd siyahısı tapılmadı.', true);
+          return;
+        }
+
+        const jsonSig = headSig || `${parsed.exportedAt || ''}|${incoming.length}`;
+        if (!forceManual && !needsBootstrap && jsonSig === prevSig) {
+          setSyncBanner(false);
+          return;
+        }
+
+        setSyncBanner(true, `Baza hazırlanır (${incoming.length} sənəd)...`, 25);
+        const stats = await mergeIncomingDocs(incoming, (label, pct) => setSyncBanner(true, label, pct));
+
+        try {
+          localStorage.setItem(LS_SYNC_SIG_KEY, jsonSig);
+          localStorage.setItem(LS_SYNC_TIME_KEY, new Date().toISOString());
+        } catch (e) {}
+
+        setSyncBanner(false);
+        showToast(`Oflayn baza hazırdır: ${stats.total} sənəd.`);
+
+        if (!document.getElementById('viewResults').classList.contains('hidden') && currentSearchCriteria) {
+          runResultsFromCriteria(currentSearchCriteria);
+        }
+      } catch (err) {
+        setSyncBanner(false);
+        if (forceManual) showToast('Yenilənmə xətası: ' + err.message, true);
+      } finally {
+        isSyncingNow = false;
+      }
+    }
+
+    /* =====================================================================
+       PWA QURAŞDIRMA VƏ SERVICE WORKER QEYDİYYATI
+    ===================================================================== */
+    function registerServiceWorker() {
+      if (!('serviceWorker' in navigator)) return;
+      if (window.location.protocol !== 'https:' && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
+        return;
+      }
+      navigator.serviceWorker.register('./sw.js').then((reg) => {
+        reg.addEventListener('updatefound', () => {
+          const nw = reg.installing;
+          if (!nw) return;
+          nw.addEventListener('statechange', () => {
+            if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+              showToast('Tətbiqin yeni versiyası hazırdır — yeniləmək üçün səhifəni təzələyin.');
+            }
+          });
+        });
+      }).catch(() => {});
+    }
+
+    function updateInstallButtonsVisibility() {
+      const canShow = !isStandaloneMode() && (Boolean(deferredInstallPrompt) || isIosDevice());
+      ['btnPwaInstallDesk', 'btnPwaInstallMob', 'btnPwaInstallSet'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('hidden', !canShow);
+      });
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      updateInstallButtonsVisibility();
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredInstallPrompt = null;
+      updateInstallButtonsVisibility();
+      showToast('Tətbiq ana ekrana əlavə edildi.');
+    });
+
+    async function triggerPwaInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        updateInstallButtonsVisibility();
+        return;
+      }
+      if (isIosDevice() && !isStandaloneMode()) {
+        openModal('iosInstallModal');
+        return;
+      }
+      showToast('Brauzer menyusundan «Ana ekrana əlavə et» seçə bilərsiniz.');
+    }
+
+    function updateOnlineStatusUI() {
+      const badge = document.getElementById('offlineBadge');
+      if (badge) badge.classList.toggle('hidden', navigator.onLine);
+    }
+
+    window.addEventListener('online', () => {
+      updateOnlineStatusUI();
+      syncFromServerJson(false);
+    });
+    window.addEventListener('offline', updateOnlineStatusUI);
+
+    /* =====================================================================
+       MOBİL MENYU VƏ OXUYUCU AXTARIŞ QUTUSU
+    ===================================================================== */
+    function toggleMobileDrawer() {
+      document.getElementById('mobileDrawer').classList.toggle('hidden');
+    }
+
+    function closeMobileDrawer() {
+      document.getElementById('mobileDrawer').classList.add('hidden');
+    }
+
+    function toggleMobileInDocSearch(forceState) {
+      const bar = document.getElementById('mobileInDocSearchBar');
+      const btn = document.getElementById('btnMobDockSearch');
+      const willOpen = typeof forceState === 'boolean' ? forceState : !bar.classList.contains('open');
+      bar.classList.toggle('open', willOpen);
+      btn.classList.toggle('active-toggle', willOpen);
+      if (willOpen) {
+        switchReaderTab('text');
+        const inp = document.getElementById('mobInDocSearchInput');
+        inp.value = document.getElementById('inDocSearchInput').value;
+        setTimeout(() => inp.focus(), 50);
+      }
+    }
+
+    function syncInDocSearch(source) {
+      const deskInp = document.getElementById('inDocSearchInput');
+      const mobInp = document.getElementById('mobInDocSearchInput');
+      if (source === 'mob') deskInp.value = mobInp.value;
+      else mobInp.value = deskInp.value;
+      runInDocSearch();
+    }
+
+    /* =====================================================================
+       MƏSUL ŞÖBƏLƏRİN İDARƏ EDİLMƏSİ (ADMIN ƏLLƏ ƏLAVƏ EDİR)
+    ===================================================================== */
+    function loadManagedDepartments() {
+      try {
+        const raw = localStorage.getItem(LS_DEPTS_KEY);
+        if (raw) {
+          const arr = JSON.parse(raw);
+          if (Array.isArray(arr)) managedDepartments = arr.filter(x => typeof x === 'string' && x.trim());
+        }
+      } catch (e) {}
+    }
+
+    function saveManagedDepartments() {
+      try { localStorage.setItem(LS_DEPTS_KEY, JSON.stringify(managedDepartments)); } catch (e) {}
+    }
+
+    function getAllKnownDepartments() {
+      const set = new Set(managedDepartments);
+      docsIndex.forEach(d => {
+        if (d.department && d.department !== 'Ümumi / DSK') set.add(d.department);
+      });
+      return Array.from(set).sort((a, b) => a.localeCompare(b, 'az'));
+    }
+
+    function refreshDepartmentControls() {
+      const depts = getAllKnownDepartments();
+      const sel = document.getElementById('searchDepartment');
+      const prev = sel.value;
+      sel.innerHTML = `<option value="">Hamısı</option>` + depts.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join('');
+      if (depts.includes(prev)) sel.value = prev;
+
+      document.getElementById('deptDatalist').innerHTML = depts.map(d => `<option value="${escapeHtml(d)}"></option>`).join('');
+      renderManagedDeptsList();
+    }
+
+    function renderManagedDeptsList() {
+      const box = document.getElementById('managedDeptsList');
+      if (!box) return;
+      if (managedDepartments.length === 0) {
+        box.innerHTML = `<p style="margin:0; font-size:13px; color:var(--slate-500);">Hələ əllə şöbə əlavə edilməyib. Yuxarıdakı xanadan mövcud struktura uyğun şöbə adlarını əlavə edin.</p>`;
+        return;
+      }
+      box.innerHTML = managedDepartments.map((name, idx) => `
+        <div class="dept-list-item">
+          <span class="wrap-safe">${escapeHtml(name)}</span>
+          <button type="button" class="btn btn-danger btn-sm" style="min-height:28px; padding:2px 9px;" onclick="removeManagedDepartment(${idx})">Sil</button>
+        </div>
+      `).join('');
+    }
+
+    function addManagedDepartment() {
+      const inp = document.getElementById('newDeptInput');
+      const name = inp.value.trim();
+      if (!name) return;
+      if (managedDepartments.some(d => azLower(d) === azLower(name))) {
+        showToast('Bu şöbə artıq siyahıda var.', true);
+        return;
+      }
+      managedDepartments.push(name);
+      managedDepartments.sort((a, b) => a.localeCompare(b, 'az'));
+      saveManagedDepartments();
+      inp.value = '';
+      refreshDepartmentControls();
+      showToast('Şöbə əlavə edildi.');
+    }
+
+    function removeManagedDepartment(idx) {
+      managedDepartments.splice(idx, 1);
+      saveManagedDepartments();
+      refreshDepartmentControls();
+      showToast('Şöbə siyahıdan çıxarıldı.');
+    }
+
+    /* =====================================================================
+       BAŞLANĞIC YÜKLƏMƏ (KURSOR İLƏ YÜNGÜL AÇILIŞ + AVTOMATİK SİNX)
+    ===================================================================== */
+    async function ensureDbReady() {
+      if (!dbReadyPromise) {
+        dbReadyPromise = (async () => {
+          const count = await loadIndexViaCursor();
+          const cleared = localStorage.getItem(LS_CLEARED_KEY) === '1';
+          if (count === 0 && !cleared) {
+            const sample = JSON.parse(JSON.stringify(SAMPLE_DOCS));
+            rebuildTwoWayRelations(sample);
+            await putDocsBatch(sample, true);
+            await loadIndexViaCursor();
+          }
+        })();
+      }
+      return dbReadyPromise;
+    }
+
+    async function initApp() {
+      registerServiceWorker();
+      updateOnlineStatusUI();
+      updateInstallButtonsVisibility();
+
+      try {
+        const s = localStorage.getItem(LS_SETTINGS_KEY);
+        if (s) {
+          const parsed = JSON.parse(s);
+          if (parsed.openMode && !parsed.docOpenMode) parsed.docOpenMode = parsed.openMode;
+          settings = { ...settings, ...parsed };
+        }
+        const r = localStorage.getItem(LS_REFS_KEY);
+        if (r) refLinks = { ...refLinks, ...JSON.parse(r) };
+      } catch (e) {}
+
+      loadManagedDepartments();
+      isAdmin = sessionStorage.getItem(SS_ADMIN_KEY) === '1';
+      hideStrikes = settings.strikeDefault === 'hide';
+      updateAdminUI();
+      applySettingsToUI();
+
+      try {
+        await ensureDbReady();
+      } catch (err) {
+        showToast('Baza yüklənmədi: ' + err.message, true);
+      }
+
+      await handleHashRoute();
+      syncFromServerJson(false);
+    }
+
+    function updateAdminUI() {
+      document.getElementById('btnAdminLogin').classList.toggle('hidden', isAdmin);
+      document.getElementById('btnAdminManage').classList.toggle('hidden', !isAdmin);
+      document.getElementById('btnAdminLogout').classList.toggle('hidden', !isAdmin);
+      document.getElementById('mobAdminRowGuest').classList.toggle('hidden', isAdmin);
+      document.getElementById('mobAdminRowLogged').classList.toggle('hidden', !isAdmin);
+      document.getElementById('btnReqEdit').classList.toggle('hidden', !isAdmin);
+      document.getElementById('refAdminAddBox').classList.toggle('hidden', !isAdmin);
+    }
+
+    function applySettingsToUI() {
+      const sheet = document.getElementById('docSheet');
+      sheet.classList.toggle('font-serif', settings.fontFamily === 'serif');
+      sheet.classList.toggle('font-sans', settings.fontFamily === 'sans');
+      sheet.classList.toggle('hide-strikes', hideStrikes);
+      sheet.style.fontSize = `${currentFontPx}px`;
+      updateStrikeButtonLabel();
+    }
+
+    /* =====================================================================
+       GÖRÜNÜŞ İDARƏETMƏSİ VƏ URL HASH ROUTER
+    ===================================================================== */
+    function showView(viewName) {
+      closeMobileDrawer();
+      toggleMobileInDocSearch(false);
+      document.getElementById('viewSearch').classList.toggle('hidden', viewName !== 'search');
+      document.getElementById('viewResults').classList.toggle('hidden', viewName !== 'results');
+      document.getElementById('viewReader').classList.toggle('hidden', viewName !== 'reader');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function goHome() {
+      docHistory = [];
+      activeDoc = null;
+      if (window.location.hash) {
+        history.pushState(null, '', window.location.pathname + window.location.search);
+      }
+      showView('search');
+    }
+
+    async function handleHashRoute() {
+      await ensureDbReady();
+      const hash = window.location.hash || '';
+
+      if (hash.startsWith('#doc=')) {
+        const docId = decodeURIComponent(hash.slice(5));
+        await openDocumentById(docId, { forceSameTab: true, pushHistory: false, updateHash: false });
+        return;
+      }
+
+      if (hash.startsWith('#results')) {
+        const qIndex = hash.indexOf('?');
+        const queryStr = qIndex !== -1 ? hash.slice(qIndex + 1) : '';
+        lastResultsHash = hash;
+        const criteria = deserializeSearchParams(queryStr);
+        populateSearchForm(criteria);
+        runResultsFromCriteria(criteria);
+        showView('results');
+        return;
+      }
+
+      showView('search');
+    }
+
+    /* =====================================================================
+       AXTARIŞ PARAMETRLƏRİNİN İCRASI
+    ===================================================================== */
+    function readSearchFormCriteria() {
+      const types = Array.from(document.querySelectorAll('input[name="searchTypeCheck"]:checked')).map(cb => cb.value);
+      return {
+        q: document.getElementById('searchWord').value.trim(),
+        exact: document.getElementById('optExact').checked,
+        inTitle: document.getElementById('optInTitle').checked,
+        inText: document.getElementById('optInText').checked,
+        types,
+        number: document.getElementById('searchNumber').value.trim(),
+        hadr: document.getElementById('searchHadr').value.trim(),
+        dateFrom: document.getElementById('searchDateFrom').value,
+        dateTo: document.getElementById('searchDateTo').value,
+        status: document.getElementById('searchStatus').value,
+        dept: document.getElementById('searchDepartment').value,
+        role: document.getElementById('searchRole').value
+      };
+    }
+
+    function populateSearchForm(c) {
+      if (!c) return;
+      document.getElementById('searchWord').value = c.q || '';
+      document.getElementById('optExact').checked = Boolean(c.exact);
+      document.getElementById('optInTitle').checked = c.inTitle !== undefined ? Boolean(c.inTitle) : true;
+      document.getElementById('optInText').checked = Boolean(c.inText);
+      const tSet = new Set(c.types || []);
+      document.querySelectorAll('input[name="searchTypeCheck"]').forEach(cb => {
+        cb.checked = tSet.has(cb.value);
+      });
+      document.getElementById('searchNumber').value = c.number || '';
+      document.getElementById('searchHadr').value = c.hadr || '';
+      document.getElementById('searchDateFrom').value = c.dateFrom || '';
+      document.getElementById('searchDateTo').value = c.dateTo || '';
+      document.getElementById('searchStatus').value = c.status || '';
+      document.getElementById('searchDepartment').value = c.dept || '';
+      document.getElementById('searchRole').value = c.role || '';
+    }
+
+    function serializeSearchParams(c) {
+      const p = new URLSearchParams();
+      if (c.q) p.set('q', c.q);
+      if (c.exact) p.set('exact', '1');
+      if (!c.inTitle) p.set('title', '0');
+      if (c.inText) p.set('text', '1');
+      if (c.types && c.types.length) p.set('types', c.types.join(','));
+      if (c.number) p.set('num', c.number);
+      if (c.hadr) p.set('hadr', c.hadr);
+      if (c.dateFrom) p.set('df', c.dateFrom);
+      if (c.dateTo) p.set('dt', c.dateTo);
+      if (c.status) p.set('st', c.status);
+      if (c.dept) p.set('dept', c.dept);
+      if (c.role) p.set('role', c.role);
+      const str = p.toString();
+      return str ? `#results?${str}` : '#results';
+    }
+
+    function deserializeSearchParams(queryStr) {
+      const p = new URLSearchParams(queryStr || '');
+      const rawTypes = p.get('types');
+      return {
+        q: p.get('q') || '',
+        exact: p.get('exact') === '1',
+        inTitle: p.get('title') !== '0',
+        inText: p.get('text') === '1',
+        types: rawTypes ? rawTypes.split(',').filter(Boolean) : [],
+        number: p.get('num') || '',
+        hadr: p.get('hadr') || '',
+        dateFrom: p.get('df') || '',
+        dateTo: p.get('dt') || '',
+        status: p.get('st') || '',
+        dept: p.get('dept') || '',
+        role: p.get('role') || ''
+      };
+    }
+
+    function resetSearchForm() {
+      document.getElementById('searchForm').reset();
+      document.getElementById('optInTitle').checked = true;
+      document.getElementById('optInText').checked = false;
+      document.getElementById('optExact').checked = false;
+    }
+
+    function handleSearchSubmit(e) {
+      e.preventDefault();
+      const criteria = readSearchFormCriteria();
+      const targetHash = serializeSearchParams(criteria);
+      const baseUrl = window.location.href.split('#')[0];
+      const fullUrl = `${baseUrl}${targetHash}`;
+
+      if (!isMobileOrStandalone()) {
+        if (settings.resultsOpenMode === 'newtab') {
+          const w = window.open(fullUrl, '_blank');
+          if (w) return;
+        } else if (settings.resultsOpenMode === 'newwindow') {
+          const w = window.open(fullUrl, '_blank', 'width=1280,height=840,resizable=yes,scrollbars=yes');
+          if (w) return;
+        }
+      }
+
+      lastResultsHash = targetHash;
+      if (window.location.hash === targetHash) {
+        runResultsFromCriteria(criteria);
+        showView('results');
+      } else {
+        window.location.hash = targetHash;
+      }
+    }
+
+    function editSearchCriteria() {
+      if (currentSearchCriteria) populateSearchForm(currentSearchCriteria);
+      history.pushState(null, '', window.location.pathname + window.location.search);
+      showView('search');
+    }
+
+    function matchesWordQuery(haystack, queryLower, exact) {
+      if (!queryLower) return true;
+      if (exact) return haystack.includes(queryLower);
+      const tokens = queryLower.split(/\s+/).filter(Boolean);
+      return tokens.every(tok => haystack.includes(tok));
+    }
+
+    function runResultsFromCriteria(c) {
+      currentSearchCriteria = c;
+      const qLower = azLower(c.q);
+      const numLower = azLower(c.number);
+      const hadrLower = azLower(c.hadr);
+      const typeSet = new Set(c.types || []);
+      const searchTitle = c.inTitle || (!c.inTitle && !c.inText);
+      const searchText = c.inText || (!c.inTitle && !c.inText);
+
+      baseResults = docsIndex.filter(d => {
+        if (typeSet.size > 0 && !typeSet.has(d.type)) return false;
+        if (numLower && !d._numLower.includes(numLower)) return false;
+        if (hadrLower && !d._hadrLower.includes(hadrLower)) return false;
+        if (c.dateFrom && (!d.date || d.date < c.dateFrom)) return false;
+        if (c.dateTo && (!d.date || d.date > c.dateTo)) return false;
+        if (c.status && d.status !== c.status) return false;
+        if (c.dept && d.department !== c.dept) return false;
+        if (c.role && d.roleKey !== c.role) return false;
+
+        if (qLower) {
+          let hay = '';
+          if (searchTitle) hay += d._titleLower + ' ' + d._numLower + ' ' + d._hadrLower + ' ';
+          if (searchText) hay += d._textLower;
+          if (!matchesWordQuery(hay, qLower, c.exact)) return false;
+        }
+        return true;
+      });
+
+      resQuickHadrOnly = false;
+      resQuickMainOnly = false;
+      document.getElementById('chipHadrOnly').classList.remove('active');
+      document.getElementById('chipMainOnly').classList.remove('active');
+      document.getElementById('resQuickStatus').value = '';
+      document.getElementById('resQuickScope').value = 'title';
+      document.getElementById('resQuickQuery').value = '';
+
+      resultsSortField = 'date';
+      resultsSortDir = 'desc';
+      resultsPage = 1;
+      applyResultsQuickFilters();
+    }
+
+    function toggleResultsChip(kind) {
+      if (kind === 'hadr') {
+        resQuickHadrOnly = !resQuickHadrOnly;
+        document.getElementById('chipHadrOnly').classList.toggle('active', resQuickHadrOnly);
+      } else if (kind === 'main') {
+        resQuickMainOnly = !resQuickMainOnly;
+        document.getElementById('chipMainOnly').classList.toggle('active', resQuickMainOnly);
+      }
+      resultsPage = 1;
+      applyResultsQuickFilters();
+    }
+
+    function applyResultsQuickFilters() {
+      const qStatus = document.getElementById('resQuickStatus').value;
+      const qScope = document.getElementById('resQuickScope').value;
+      const qText = azLower(document.getElementById('resQuickQuery').value.trim());
+
+      filteredResults = baseResults.filter(d => {
+        if (resQuickHadrOnly && !d.hadrNumber) return false;
+        if (resQuickMainOnly && !d.isMain) return false;
+        if (qStatus && d.status !== qStatus) return false;
+        if (qText) {
+          const hay = qScope === 'text' ? (d._titleLower + ' ' + d._textLower) : (d._titleLower + ' ' + d._numLower + ' ' + d._hadrLower);
+          if (!matchesWordQuery(hay, qText, false)) return false;
+        }
+        return true;
+      });
+
+      resultsPage = 1;
+      sortAndRenderResults();
+    }
+
+    function toggleSort(field) {
+      if (resultsSortField === field) {
+        resultsSortDir = resultsSortDir === 'desc' ? 'asc' : 'desc';
+      } else {
+        resultsSortField = field;
+        resultsSortDir = field === 'date' ? 'desc' : 'asc';
+      }
+      sortAndRenderResults();
+    }
+
+    function updateSortIcons() {
+      ['number', 'hadr', 'date'].forEach(f => {
+        const el = document.getElementById(`sortIcon_${f}`);
+        if (!el) return;
+        el.textContent = resultsSortField === f ? (resultsSortDir === 'desc' ? '▼' : '▲') : '';
+      });
+    }
+
+    function sortAndRenderResults() {
+      updateSortIcons();
+      const mult = resultsSortDir === 'desc' ? -1 : 1;
+      filteredResults.sort((a, b) => {
+        if (resultsSortField === 'date') return mult * (a.date || '').localeCompare(b.date || '');
+        if (resultsSortField === 'number') return mult * (a.number || '').localeCompare(b.number || '', 'az', { numeric: true });
+        if (resultsSortField === 'hadr') return mult * (a.hadrNumber || '').localeCompare(b.hadrNumber || '', 'az', { numeric: true });
+        return 0;
+      });
+      renderResultsPage();
+    }
+
+    function handleDocLinkClick(event, docId) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.button === 1) return;
+      event.preventDefault();
+      openDocumentById(docId, { forceSameTab: false, pushHistory: false, updateHash: true });
+    }
+
+    function renderResultsPage() {
+      const total = filteredResults.length;
+      const totalPages = Math.max(1, Math.ceil(total / resultsPageSize));
+      if (resultsPage > totalPages) resultsPage = totalPages;
+
+      document.getElementById('resultsCountSummary').textContent = `Tapılan sənədlər: ${total}`;
+      const tbody = document.getElementById('resultsTableBody');
+      const cards = document.getElementById('resultsCards');
+      const pagEl = document.getElementById('resultsPagination');
+
+      if (total === 0) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; padding:32px; color:var(--slate-500);">Seçilmiş meyarlara uyğun sənəd tapılmadı.</td></tr>`;
+        cards.innerHTML = `<div class="card" style="padding:24px; text-align:center; color:var(--slate-500);">Seçilmiş meyarlara uyğun sənəd tapılmadı.</div>`;
+        pagEl.classList.add('hidden');
+        return;
+      }
+
+      const start = (resultsPage - 1) * resultsPageSize;
+      const slice = filteredResults.slice(start, start + resultsPageSize);
+
+      tbody.innerHTML = slice.map((d, idx) => {
+        const href = `#doc=${encodeURIComponent(d.id)}`;
+        const titleCls = isRepealedStatus(d.status) ? 'doc-link repealed-title wrap-safe' : 'doc-link wrap-safe';
+        return `
+          <tr>
+            <td style="color:var(--slate-500); font-weight:700;">${start + idx + 1}</td>
+            <td class="col-type-cell">${escapeHtml(d.type)}</td>
+            <td>
+              <a class="${titleCls}" href="${href}" onclick="handleDocLinkClick(event, '${escapeHtml(d.id)}')">${escapeHtml(d.title)}</a>
+            </td>
+            <td class="wrap-safe" style="color:var(--slate-700); font-size:12.5px;">${escapeHtml(d.department || '—')}</td>
+            <td style="font-weight:600; white-space:nowrap;">${escapeHtml(d.number || '—')}</td>
+            <td style="font-family:monospace; font-size:12px; white-space:nowrap;">${escapeHtml(d.hadrNumber || '—')}</td>
+            <td style="white-space:nowrap;">${formatDateAz(d.date)}</td>
+            <td>${renderStatusBadge(d.status)}</td>
+          </tr>
+        `;
+      }).join('');
+
+      cards.innerHTML = slice.map(d => {
+        const href = `#doc=${encodeURIComponent(d.id)}`;
+        const titleCls = isRepealedStatus(d.status) ? 'doc-link repealed-title wrap-safe' : 'doc-link wrap-safe';
+        return `
+          <div class="doc-card">
+            <div class="doc-card-top">
+              <span class="badge badge-type">${escapeHtml(d.type)}</span>
+              ${renderStatusBadge(d.status)}
+            </div>
+            <a class="${titleCls}" style="font-size:14.5px; display:block;" href="${href}" onclick="handleDocLinkClick(event, '${escapeHtml(d.id)}')">${escapeHtml(d.title)}</a>
+            <div class="doc-card-meta">
+              <span><strong>Şöbə:</strong> ${escapeHtml(d.department || '—')}</span>
+              <span><strong>№:</strong> ${escapeHtml(d.number || '—')}</span>
+              <span><strong>Tarix:</strong> ${formatDateAz(d.date)}</span>
+              ${d.hadrNumber ? `<span><strong>Reyestr №:</strong> ${escapeHtml(d.hadrNumber)}</span>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      renderPaginationBar(pagEl, resultsPage, totalPages, total);
+    }
+
+    function changePageSize(newSize) {
+      resultsPageSize = parseInt(newSize, 10) || 25;
+      resultsPage = 1;
+      renderResultsPage();
+    }
+
+    function renderPaginationBar(container, currentPage, totalPages, totalItems) {
+      container.classList.remove('hidden');
+      const sItem = (currentPage - 1) * resultsPageSize + 1;
+      const eItem = Math.min(currentPage * resultsPageSize, totalItems);
+
+      const pages = [];
+      const addP = n => { if (n >= 1 && n <= totalPages && !pages.includes(n)) pages.push(n); };
+      addP(1);
+      for (let i = currentPage - 1; i <= currentPage + 1; i++) addP(i);
+      addP(totalPages);
+      pages.sort((a, b) => a - b);
+
+      let btnsHtml = '';
+      if (totalPages > 1) {
+        btnsHtml += `<button type="button" class="btn btn-neutral btn-sm" ${currentPage <= 1 ? 'disabled' : ''} data-p="${currentPage - 1}">← Əvvəlki</button>`;
+        let prev = 0;
+        for (const p of pages) {
+          if (prev && p - prev > 1) btnsHtml += `<span style="padding:0 4px; color:var(--slate-400);">…</span>`;
+          btnsHtml += `<button type="button" class="btn btn-sm ${p === currentPage ? 'btn-page-active' : 'btn-neutral'}" data-p="${p}">${p}</button>`;
+          prev = p;
+        }
+        btnsHtml += `<button type="button" class="btn btn-neutral btn-sm" ${currentPage >= totalPages ? 'disabled' : ''} data-p="${currentPage + 1}">Növbəti →</button>`;
+      }
+
+      container.innerHTML = `
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px;">
+          <span class="page-info">Göstərilir: ${sItem}–${eItem} / ${totalItems}</span>
+          <label class="per-page-wrap">
+            <span>Səhifədə:</span>
+            <select class="strip-select" onchange="changePageSize(this.value)">
+              <option value="25" ${resultsPageSize === 25 ? 'selected' : ''}>25</option>
+              <option value="50" ${resultsPageSize === 50 ? 'selected' : ''}>50</option>
+              <option value="100" ${resultsPageSize === 100 ? 'selected' : ''}>100</option>
+            </select>
+          </label>
+        </div>
+        <div class="page-btns">${btnsHtml}</div>
+      `;
+
+      container.querySelectorAll('button[data-p]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          resultsPage = parseInt(btn.dataset.p, 10);
+          renderResultsPage();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+    }
+
+    /* =====================================================================
+       4-CÜ BLOK: SƏNƏD OXUYUCUSU
+    ===================================================================== */
+    async function openDocumentById(docId, opts = {}) {
+      const { forceSameTab = false, pushHistory = true, updateHash = true } = opts;
+
+      if (!forceSameTab && !isMobileOrStandalone() && settings.docOpenMode === 'newtab') {
+        const base = window.location.href.split('#')[0];
+        const w = window.open(`${base}#doc=${encodeURIComponent(docId)}`, '_blank');
+        if (w) return;
+      }
+
+      const doc = await getDocById(docId);
+      if (!doc) {
+        showToast('Sənəd bazada tapılmadı.', true);
+        return;
+      }
+
+      if (pushHistory && activeDoc && activeDoc.id !== doc.id) {
+        docHistory.push(activeDoc.id);
+      }
+      activeDoc = doc;
+      hideStrikes = settings.strikeDefault === 'hide';
+
+      const targetHash = `#doc=${encodeURIComponent(doc.id)}`;
+      if (updateHash && window.location.hash !== targetHash) {
+        history.pushState(null, '', targetHash);
+      }
+
+      document.getElementById('btnOpenDocNewTab').href = `${window.location.href.split('#')[0]}${targetHash}`;
+      document.getElementById('btnReaderBack').textContent = docHistory.length > 0 ? '← Əvvəlki akt' : '← Geri';
+
+      renderReaderHeader(doc);
+      renderReaderTextTab(doc);
+      renderReaderRequisitesTab(doc);
+      renderReaderRelatedTab(doc);
+      renderReaderAttachmentsTab(doc);
+
+      switchReaderTab('text');
+      applySettingsToUI();
+      showView('reader');
+
+      const q = (currentSearchCriteria && currentSearchCriteria.q) ? currentSearchCriteria.q : '';
+      document.getElementById('inDocSearchInput').value = q;
+      document.getElementById('mobInDocSearchInput').value = q;
+      if (q && q.length >= 2) runInDocSearch();
+      else {
+        inDocMarks = [];
+        inDocCurrentIdx = -1;
+        setMatchCountText('0/0');
+      }
+    }
+
+    function navigateBack() {
+      if (docHistory.length > 0) {
+        const prevId = docHistory.pop();
+        openDocumentById(prevId, { forceSameTab: true, pushHistory: false, updateHash: true });
+        return;
+      }
+      if (lastResultsHash) {
+        window.location.hash = lastResultsHash;
+      } else {
+        goHome();
+      }
+    }
+
+    function renderReaderHeader(doc) {
+      const normType = normalizeTypeLabel(doc.type);
+      const roleDisp = roleKeyToDisplay(normalizeRoleKey(doc));
+      document.getElementById('readerHeaderBlock').innerHTML = `
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+          <span class="badge badge-type">${escapeHtml(normType)}</span>
+          <span class="badge" style="background:var(--slate-100); color:var(--slate-700); border-color:var(--slate-200);">${escapeHtml(roleDisp)}</span>
+          ${renderStatusBadge(doc.status)}
+        </div>
+        <h2 class="reader-title wrap-safe">${escapeHtml(doc.title)}</h2>
+        <div class="key-facts-bar">
+          <div><span class="kf-label">Aktın nömrəsi</span><span class="kf-val">${escapeHtml(doc.number || '—')}</span></div>
+          <div><span class="kf-label">Qəbul tarixi</span><span class="kf-val">${formatDateAz(doc.date)}</span></div>
+          <div><span class="kf-label">Qüvvəyə minmə</span><span class="kf-val">${formatDateAz(doc.effectiveDate)}</span></div>
+          <div><span class="kf-label">Reyestr № (HADR)</span><span class="kf-val">${escapeHtml(doc.hadrNumber || '—')}</span></div>
+          <div><span class="kf-label">Məsul şöbə</span><span class="kf-val wrap-safe">${escapeHtml(doc.department || '—')}</span></div>
+        </div>
+      `;
+    }
+
+    function renderReaderTextTab(doc) {
+      const sheet = document.getElementById('docSheet');
+      const rawHtml = (doc.html && doc.html.trim())
+        ? doc.html
+        : `<p>${escapeHtml(doc.text || 'Mətn mövcud deyil.').replace(/\n/g, '<br>')}</p>`;
+
+      sheet.innerHTML = rawHtml;
+
+      sheet.querySelectorAll('p, div').forEach(el => {
+        if (el.querySelector('table, img, hr')) return;
+        const txt = (el.textContent || '').replace(/\u00a0/g, '').trim();
+        if (!txt) el.remove();
+      });
+
+      sheet.querySelectorAll('br + br').forEach(br => br.remove());
+
+      sheet.querySelectorAll('table').forEach(tbl => {
+        if (tbl.parentElement && tbl.parentElement.classList.contains('table-wrap')) return;
+        const wrap = document.createElement('div');
+        wrap.className = 'table-wrap';
+        tbl.parentNode.insertBefore(wrap, tbl);
+        wrap.appendChild(tbl);
+      });
+
+      sheet.querySelectorAll('a').forEach(a => {
+        let eqId = a.getAttribute('data-eqanun-id') || '';
+        const href = a.getAttribute('href') || '';
+        if (!eqId) {
+          const m = href.match(/\/framework\/(\d+)/);
+          if (m) eqId = m[1];
+        }
+        if (eqId && eqanunIdToDocId.has(eqId)) {
+          const localDocId = eqanunIdToDocId.get(eqId);
+          a.classList.add('internal-act-link');
+          a.href = `#doc=${encodeURIComponent(localDocId)}`;
+          a.title = 'Reyestrdə aç';
+          a.removeAttribute('target');
+          a.addEventListener('click', (ev) => {
+            if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button === 1) return;
+            ev.preventDefault();
+            openDocumentById(localDocId, { forceSameTab: false, pushHistory: true, updateHash: true });
+          });
+        } else if (eqId) {
+          a.classList.add('external-act-link');
+          a.href = `https://e-qanun.az/framework/${eqId}`;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.title = 'e-qanun.az-da yeni vərəqdə aç';
+        } else if (href) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+      });
+    }
+
+    function renderReaderRequisitesTab(doc) {
+      const rows = [
+        ['Sənədin adı', escapeHtml(doc.title)],
+        ['Aktın növü', escapeHtml(normalizeTypeLabel(doc.type))],
+        ['Aktın rolu', escapeHtml(roleKeyToDisplay(normalizeRoleKey(doc)))],
+        ['Aktın nömrəsi', escapeHtml(doc.number || '—')],
+        ['Qəbul tarixi', formatDateAz(doc.date)],
+        ['Qüvvəyə minmə tarixi', formatDateAz(doc.effectiveDate)],
+        ['Reyestr nömrəsi (HADR)', escapeHtml(doc.hadrNumber || '—')],
+        ['HADR qeydiyyat tarixi', formatDateAz(doc.hadrDate)],
+        ['Təsnifat kodları', Array.isArray(doc.classCodes) && doc.classCodes.length ? escapeHtml(doc.classCodes.join(', ')) : '—'],
+        ['Statusu', renderStatusBadge(doc.status)],
+        ['Məsul şöbə', escapeHtml(doc.department || '—')],
+        ['Həyat dövrü mərhələsi', escapeHtml(doc.lifecycleStage || (doc.sourceUrl ? 'e-qanun.az-da dərc edildi' : 'İmzalandı'))],
+        ['e-qanun.az keçidi', doc.sourceUrl ? `<a class="internal-act-link" href="${escapeHtml(doc.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(doc.sourceUrl)} ↗</a>` : 'Daxili reyestr']
+      ];
+
+      document.getElementById('requisitesBody').innerHTML = `
+        <table class="req-table">
+          <tbody>${rows.map(([k, v]) => `<tr><th>${k}</th><td class="wrap-safe">${v}</td></tr>`).join('')}</tbody>
+        </table>
+      `;
+    }
+
+    function renderReaderRelatedTab(doc) {
+      const rels = Array.isArray(doc.relatedDocs) ? doc.relatedDocs : [];
+      const refsOut = rels.filter(r => r.direction === 'references');
+      const refsIn = rels.filter(r => r.direction === 'referencedBy');
+
+      const localEqIds = new Set(rels.map(r => String(r.eqanunId || '')));
+      const externalIds = (Array.isArray(doc.referencedIds) ? doc.referencedIds : [])
+        .map(String)
+        .filter(id => id && id !== String(doc.eqanunId || '') && !eqanunIdToDocId.has(id) && !localEqIds.has(id));
+
+      const totalRel = refsOut.length + refsIn.length + externalIds.length;
+      document.getElementById('tabBtnRelated').textContent = `Əlaqəli sənədlər (${totalRel})`;
+
+      const renderRelCards = (list) => list.length === 0
+        ? `<p style="margin:0; font-size:13px; color:var(--slate-500);">Məlumat yoxdur.</p>`
+        : list.map(r => {
+            const targetId = r.docId || eqanunIdToDocId.get(String(r.eqanunId || ''));
+            const href = targetId ? `#doc=${encodeURIComponent(targetId)}` : '#';
+            return `
+              <a class="rel-card" href="${href}" onclick="${targetId ? `handleRelatedClick(event, '${escapeHtml(targetId)}')` : 'return false;'}">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px; margin-bottom:4px;">
+                  <span class="badge badge-type">${escapeHtml(r.relationLabel || 'Əlaqəli akt')}</span>
+                  ${renderStatusBadge(r.status)}
+                </div>
+                <div style="font-weight:700; color:var(--navy-900); font-size:13.5px;" class="wrap-safe">${escapeHtml(r.title)}</div>
+                <div style="font-size:12px; color:var(--slate-600); margin-top:4px;">
+                  № ${escapeHtml(r.number || '—')} • Tarix: ${formatDateAz(r.date)}
+                </div>
+              </a>
+            `;
+          }).join('');
+
+      const extHtml = externalIds.length === 0
+        ? `<p style="margin:0; font-size:13px; color:var(--slate-500);">Kənar istinad tapılmadı.</p>`
+        : `<div class="btn-group">${externalIds.map(id => `<a class="btn btn-neutral btn-sm" href="https://e-qanun.az/framework/${escapeHtml(id)}" target="_blank" rel="noopener noreferrer">e-qanun.az / #${escapeHtml(id)} ↗</a>`).join('')}</div>`;
+
+      document.getElementById('relatedBody').innerHTML = `
+        <div class="rel-section">
+          <h3>Bu aktın istinad etdiyi DSK sənədləri (${refsOut.length})</h3>
+          ${renderRelCards(refsOut)}
+        </div>
+        <div class="rel-section">
+          <h3>Bu akta dəyişiklik / istinad edən DSK sənədləri (${refsIn.length})</h3>
+          ${renderRelCards(refsIn)}
+        </div>
+        <div class="rel-section" style="margin-bottom:0;">
+          <h3>Digər qanunvericilik aktlarına istinadlar (${externalIds.length})</h3>
+          ${extHtml}
+        </div>
+      `;
+    }
+
+    function handleRelatedClick(event, targetId) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.button === 1) return;
+      event.preventDefault();
+      openDocumentById(targetId, { forceSameTab: false, pushHistory: true, updateHash: true });
+    }
+
+    /* =====================================================================
+       QOŞMALAR VƏ PDF BLOB URL DƏSTƏYİ
+    ===================================================================== */
+    function dataUrlToBlob(dataUrl) {
+      const parts = String(dataUrl || '').split(',');
+      if (parts.length < 2) return null;
+      const mimeMatch = parts[0].match(/:(.*?);/);
+      const mime = mimeMatch ? mimeMatch[1] : 'application/octet-stream';
+      const bin = atob(parts[1]);
+      const arr = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      return new Blob([arr], { type: mime });
+    }
+
+    function openAttachmentBlob(idx, downloadMode) {
+      if (!activeDoc || !Array.isArray(activeDoc.attachments)) return;
+      const att = activeDoc.attachments[idx];
+      if (!att || !att.dataUrl) return;
+      const blob = dataUrlToBlob(att.dataUrl);
+      if (!blob) {
+        showToast('Fayl oxuna bilmədi.', true);
+        return;
+      }
+      const blobUrl = URL.createObjectURL(blob);
+      if (downloadMode) {
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = att.name || 'qosma';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 60000);
+      } else {
+        window.open(blobUrl, '_blank');
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 180000);
+      }
+    }
+
+    function renderReaderAttachmentsTab(doc) {
+      const atts = Array.isArray(doc.attachments) ? doc.attachments : [];
+      document.getElementById('tabBtnAttachments').textContent = `Qoşmalar (${atts.length})`;
+
+      const listHtml = atts.length === 0
+        ? `<p style="margin:0 0 14px; font-size:13px; color:var(--slate-500);">Bu sənədə əlavə edilmiş qoşma fayl yoxdur.</p>`
+        : `<div class="form-stack" style="gap:8px; margin-bottom:16px;">${atts.map((a, idx) => `
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; padding:10px 14px; background:var(--slate-50); border:1px solid var(--slate-200); border-radius:8px;">
+              <span style="font-weight:700; font-size:13px;" class="wrap-safe">${escapeHtml(a.name)}</span>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openAttachmentBlob(${idx}, false)">Aç</button>
+                <button type="button" class="btn btn-neutral btn-sm" onclick="openAttachmentBlob(${idx}, true)">Yüklə</button>
+                ${isAdmin ? `<button type="button" class="btn btn-danger btn-sm" onclick="removeReaderAttachment(${idx})">Sil</button>` : ''}
+              </div>
+            </div>
+          `).join('')}</div>`;
+
+      document.getElementById('attachmentsBody').innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:15px; color:var(--navy-900);">Sənədin qoşma faylları</h3>
+        ${listHtml}
+        <div class="btn-group" style="padding-top:12px; border-top:1px solid var(--slate-200);">
+          <button type="button" class="btn btn-secondary btn-sm" onclick="exportActiveDocWord()">Word (.doc) yüklə</button>
+          <button type="button" class="btn btn-neutral btn-sm" onclick="printActiveDoc()">Çap / PDF</button>
+          ${isAdmin ? `<button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('readerAttachInput').click()">+ Fayl əlavə et</button>` : ''}
+        </div>
+      `;
+    }
+
+    function switchReaderTab(tabName) {
+      document.querySelectorAll('#readerTabsBar .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.getElementById('tabPanelText').classList.toggle('hidden', tabName !== 'text');
+      document.getElementById('tabPanelRequisites').classList.toggle('hidden', tabName !== 'requisites');
+      document.getElementById('tabPanelRelated').classList.toggle('hidden', tabName !== 'related');
+      document.getElementById('tabPanelAttachments').classList.toggle('hidden', tabName !== 'attachments');
+    }
+
+    /* =====================================================================
+       OXUYUCU ALƏTLƏRİ
+    ===================================================================== */
+    function printActiveDoc() {
+      if (!activeDoc) return;
+      switchReaderTab('text');
+      toggleMobileInDocSearch(false);
+      clearInDocHighlights();
+      setTimeout(() => window.print(), 80);
+    }
+
+    function stepFontSize(delta) {
+      currentFontPx = Math.max(12, Math.min(24, currentFontPx + delta));
+      document.getElementById('docSheet').style.fontSize = `${currentFontPx}px`;
+    }
+
+    function toggleStrikeVisibility() {
+      hideStrikes = !hideStrikes;
+      document.getElementById('docSheet').classList.toggle('hide-strikes', hideStrikes);
+      updateStrikeButtonLabel();
+    }
+
+    function updateStrikeButtonLabel() {
+      const btn = document.getElementById('btnToggleStrikes');
+      btn.textContent = hideStrikes ? 'Çıxarılmışlar: Gizli' : 'Çıxarılmışlar: Açıq';
+      btn.classList.toggle('active-toggle', hideStrikes);
+
+      const mobBtn = document.getElementById('btnMobDockStrikes');
+      if (mobBtn) {
+        mobBtn.textContent = hideStrikes ? 'Təmiz' : 'Xəttli';
+        mobBtn.classList.toggle('active-toggle', hideStrikes);
+      }
+    }
+
+    function exportActiveDocWord() {
+      if (!activeDoc) return;
+      const d = activeDoc;
+      const safeFile = (d.number || d.eqanunId || 'akt').replace(/[^0-9A-Za-zƏəÖöÜüÇçŞşĞğİı_\-]+/g, '_');
+      const wordHtml = `<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" lang="az">
+<head>
+<meta charset="utf-8" />
+<title>${escapeHtml(d.title)}</title>
+<style>
+  body { font-family: "Times New Roman", serif; font-size: 12pt; line-height: 1.35; color: #000; }
+  p { margin: 0; }
+  h2 { font-size: 13.5pt; text-align: center; }
+  table { border-collapse: collapse; width: 100%; margin: 8pt 0; }
+  th, td { border: 1px solid #333; padding: 4pt 6pt; vertical-align: top; }
+  .meta th { background: #f1f5f9; width: 30%; text-align: left; }
+  del, s, strike, [data-strike="true"] { text-decoration: line-through; color: #64748b; }
+</style>
+</head>
+<body>
+  <h2>${escapeHtml(d.title)}</h2>
+  <table class="meta">
+    <tr><th>Aktın növü / rolu</th><td>${escapeHtml(normalizeTypeLabel(d.type))} (${escapeHtml(roleKeyToDisplay(normalizeRoleKey(d)))})</td></tr>
+    <tr><th>Aktın nömrəsi</th><td>${escapeHtml(d.number || '—')}</td></tr>
+    <tr><th>Qəbul tarixi</th><td>${formatDateAz(d.date)}</td></tr>
+    <tr><th>Qüvvəyə minmə tarixi</th><td>${formatDateAz(d.effectiveDate)}</td></tr>
+    <tr><th>Reyestr № (HADR) / tarixi</th><td>${escapeHtml(d.hadrNumber || '—')} (${formatDateAz(d.hadrDate)})</td></tr>
+    <tr><th>Status</th><td>${escapeHtml(d.status || '')}</td></tr>
+    <tr><th>Məsul şöbə</th><td>${escapeHtml(d.department || '—')}</td></tr>
+  </table>
+  <hr />
+  ${document.getElementById('docSheet').innerHTML}
+</body>
+</html>`;
+
+      const blob = new Blob(['\ufeff', wordHtml], { type: 'application/msword;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `DSK_Akt_${safeFile}.doc`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+      showToast('Word (.doc) faylı yükləndi.');
+    }
+
+    function clearInDocHighlights() {
+      const sheet = document.getElementById('docSheet');
+      sheet.querySelectorAll('mark.doc-hl').forEach(m => {
+        const parent = m.parentNode;
+        if (!parent) return;
+        parent.replaceChild(document.createTextNode(m.textContent), m);
+        parent.normalize();
+      });
+      inDocMarks = [];
+      inDocCurrentIdx = -1;
+    }
+
+    function setMatchCountText(txt) {
+      document.getElementById('inDocMatchCount').textContent = txt;
+      document.getElementById('mobInDocMatchCount').textContent = txt;
+    }
+
+    function runInDocSearch() {
+      clearInDocHighlights();
+      const rawQuery = document.getElementById('inDocSearchInput').value.trim();
+      if (!rawQuery || rawQuery.length < 2) {
+        setMatchCountText('0/0');
+        return;
+      }
+
+      const qLower = azLower(rawQuery);
+      const sheet = document.getElementById('docSheet');
+      const walker = document.createTreeWalker(sheet, NodeFilter.SHOW_TEXT, null);
+      const nodes = [];
+      let n;
+      while ((n = walker.nextNode())) {
+        if (n.nodeValue && n.nodeValue.trim()) nodes.push(n);
+      }
+
+      for (const textNode of nodes) {
+        const val = textNode.nodeValue;
+        const low = azLower(val);
+        if (!low.includes(qLower)) continue;
+
+        const frag = document.createDocumentFragment();
+        let pos = 0;
+        let idx = low.indexOf(qLower, pos);
+        while (idx !== -1) {
+          if (idx > pos) frag.appendChild(document.createTextNode(val.slice(pos, idx)));
+          const mark = document.createElement('mark');
+          mark.className = 'doc-hl';
+          mark.textContent = val.slice(idx, idx + rawQuery.length);
+          frag.appendChild(mark);
+          inDocMarks.push(mark);
+          pos = idx + rawQuery.length;
+          idx = low.indexOf(qLower, pos);
+        }
+        if (pos < val.length) frag.appendChild(document.createTextNode(val.slice(pos)));
+        textNode.parentNode.replaceChild(frag, textNode);
+      }
+
+      if (inDocMarks.length > 0) {
+        inDocCurrentIdx = 0;
+        focusInDocMark(0);
+      } else {
+        setMatchCountText('0/0');
+      }
+    }
+
+    function focusInDocMark(idx) {
+      inDocMarks.forEach(m => m.classList.remove('current'));
+      const target = inDocMarks[idx];
+      if (!target) return;
+      target.classList.add('current');
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setMatchCountText(`${idx + 1}/${inDocMarks.length}`);
+    }
+
+    function jumpInDocMatch(delta) {
+      if (inDocMarks.length === 0) return;
+      inDocCurrentIdx = (inDocCurrentIdx + delta + inDocMarks.length) % inDocMarks.length;
+      focusInDocMark(inDocCurrentIdx);
+    }
+
+    async function handleReaderAttachmentUpload(e) {
+      if (!isAdmin || !activeDoc) return;
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      const atts = Array.isArray(activeDoc.attachments) ? activeDoc.attachments : [];
+      for (const f of files) {
+        const dataUrl = await readFileAsDataUrl(f);
+        atts.push({ name: f.name, type: f.type, dataUrl });
+      }
+      activeDoc.attachments = atts;
+      await putDocFull(activeDoc);
+      renderReaderAttachmentsTab(activeDoc);
+      showToast(`${files.length} qoşma fayl əlavə edildi.`);
+      e.target.value = '';
+    }
+
+    async function removeReaderAttachment(idx) {
+      if (!isAdmin || !activeDoc) return;
+      activeDoc.attachments.splice(idx, 1);
+      await putDocFull(activeDoc);
+      renderReaderAttachmentsTab(activeDoc);
+      showToast('Qoşma fayl silindi.');
+    }
+
+    /* =====================================================================
+       ADMİN PANELİ
+    ===================================================================== */
+    function openLoginModal() {
+      document.getElementById('adminPassInput').value = '';
+      openModal('loginModal');
+      setTimeout(() => document.getElementById('adminPassInput').focus(), 60);
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      if (document.getElementById('adminPassInput').value === 'admin123') {
+        isAdmin = true;
+        sessionStorage.setItem(SS_ADMIN_KEY, '1');
+        updateAdminUI();
+        closeModal('loginModal');
+        if (activeDoc) renderReaderAttachmentsTab(activeDoc);
+        showToast('Admin rejimi aktivləşdirildi.');
+      } else {
+        showToast('Şifrə yanlışdır.', true);
+      }
+    }
+
+    function logoutAdmin() {
+      isAdmin = false;
+      sessionStorage.removeItem(SS_ADMIN_KEY);
+      updateAdminUI();
+      if (activeDoc) renderReaderAttachmentsTab(activeDoc);
+      showToast('Admin rejimindən çıxış edildi.');
+    }
+
+    function openAdminModal(tab = 'import') {
+      if (!isAdmin) return;
+      switchAdminTab(tab);
+      renderManagedDeptsList();
+      openModal('adminModal');
+    }
+
+    function switchAdminTab(tab) {
+      document.querySelectorAll('[data-admintab]').forEach(btn => {
+        const active = btn.dataset.admintab === tab;
+        btn.classList.toggle('btn-primary', active);
+        btn.classList.toggle('btn-neutral', !active);
+      });
+      document.getElementById('adminPanelImport').classList.toggle('hidden', tab !== 'import');
+      document.getElementById('adminPanelEditor').classList.toggle('hidden', tab !== 'editor');
+      document.getElementById('adminPanelDepartments').classList.toggle('hidden', tab !== 'departments');
+      document.getElementById('adminPanelBulk').classList.toggle('hidden', tab !== 'bulk');
+    }
+
+    function handleJsonImport(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+
+      const progBox = document.getElementById('importProgressBox');
+      const progLabel = document.getElementById('importProgressLabel');
+      const progPct = document.getElementById('importProgressPct');
+      const progFill = document.getElementById('importProgressFill');
+      progBox.classList.remove('hidden');
+      progLabel.textContent = 'JSON faylı oxunur...';
+      progPct.textContent = '10%';
+      progFill.style.width = '10%';
+
+      const reader = new FileReader();
+      reader.onload = async () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          const incoming = Array.isArray(parsed)
+            ? parsed
+            : (parsed && Array.isArray(parsed.documents) ? parsed.documents : null);
+
+          if (!incoming) {
+            showToast('JSON faylında "documents" siyahısı tapılmadı.', true);
+            progBox.classList.add('hidden');
+            return;
+          }
+
+          progLabel.textContent = 'IndexedDB-yə yazılır...';
+          progPct.textContent = '25%';
+          progFill.style.width = '25%';
+
+          const stats = await mergeIncomingDocs(incoming, (label, pct) => {
+            progLabel.textContent = label;
+            progPct.textContent = `${pct}%`;
+            progFill.style.width = `${pct}%`;
+          });
+
+          try { localStorage.setItem(LS_SYNC_TIME_KEY, new Date().toISOString()); } catch (err) {}
+          setTimeout(() => progBox.classList.add('hidden'), 1200);
+          showToast(`İdxal tamamlandı: ${stats.added} yeni, ${stats.updated} yeniləndi. Cəmi: ${stats.total} sənəd.`);
+        } catch (err) {
+          progBox.classList.add('hidden');
+          showToast('JSON idxal xətası: ' + err.message, true);
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+      e.target.value = '';
+    }
+
+    async function exportFullJson() {
+      const fullDocs = await getAllDocsFull();
+      const payload = {
+        schemaVersion: 3,
+        exportedAt: new Date().toISOString(),
+        source: 'akt.stat.gov.az',
+        total: fullDocs.length,
+        documents: fullDocs
+      };
+      const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'akt-stat-gov-az-v3.json';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+      showToast(`Baza ixrac edildi (${fullDocs.length} sənəd).`);
+    }
+
+    function requestClearDatabase() {
+      openConfirmModal(
+        'Bazanı təmizləmək',
+        `Bazadakı bütün ${docsIndex.length} sənəd IndexedDB-dən silinəcək. Davam etmək istəyirsiniz?`,
+        async () => {
+          await putDocsBatch([], true);
+          try {
+            localStorage.setItem(LS_CLEARED_KEY, '1');
+            localStorage.removeItem(LS_SYNC_SIG_KEY);
+          } catch (e) {}
+          await loadIndexViaCursor();
+          goHome();
+          showToast('Baza tam təmizləndi.');
+        }
+      );
+    }
+
+    function resetDocEditor() {
+      document.getElementById('docEditorForm').reset();
+      document.getElementById('edId').value = '';
+      editorTempAttachments = [];
+      renderEditorAttachments();
+    }
+
+    function editActiveDocument() {
+      if (!isAdmin || !activeDoc) return;
+      const d = activeDoc;
+      document.getElementById('edId').value = d.id;
+      document.getElementById('edTitle').value = d.title || '';
+      document.getElementById('edType').value = normalizeTypeLabel(d.type);
+      const rk = normalizeRoleKey(d);
+      document.getElementById('edRole').value = rk === 'amend' ? 'Dəyişiklik qərarı' : rk === 'repeal' ? 'Ləğvetmə qərarı' : 'Əsas qərar';
+      document.getElementById('edStatus').value = d.status || 'Qüvvədədir';
+      document.getElementById('edNumber').value = d.number || '';
+      document.getElementById('edDate').value = d.date || '';
+      document.getElementById('edEffectiveDate').value = d.effectiveDate || '';
+      document.getElementById('edHadrNumber').value = d.hadrNumber || '';
+      document.getElementById('edHadrDate').value = d.hadrDate || '';
+      document.getElementById('edLifecycle').value = d.lifecycleStage || 'İmzalandı';
+      document.getElementById('edDepartment').value = d.department || '';
+      document.getElementById('edParentRefs').value = Array.isArray(d.referencedIds) ? d.referencedIds.join(', ') : '';
+      document.getElementById('edSourceUrl').value = d.sourceUrl || '';
+      document.getElementById('edHtml').value = d.html || d.text || '';
+      editorTempAttachments = Array.isArray(d.attachments) ? JSON.parse(JSON.stringify(d.attachments)) : [];
+      renderEditorAttachments();
+      openAdminModal('editor');
+    }
+
+    async function handleEditorFileSelect(e) {
+      const files = Array.from(e.target.files || []);
+      for (const f of files) {
+        const dataUrl = await readFileAsDataUrl(f);
+        editorTempAttachments.push({ name: f.name, type: f.type, dataUrl });
+      }
+      renderEditorAttachments();
+      e.target.value = '';
+    }
+
+    function renderEditorAttachments() {
+      document.getElementById('edFilesList').innerHTML = editorTempAttachments.map((a, idx) => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:6px 10px; background:var(--slate-100); border-radius:6px; font-size:12.5px;">
+          <span class="wrap-safe">${escapeHtml(a.name)}</span>
+          <button type="button" class="btn btn-danger btn-sm" style="min-height:28px; padding:2px 8px;" onclick="editorTempAttachments.splice(${idx},1); renderEditorAttachments();">Sil</button>
+        </div>
+      `).join('');
+    }
+
+    async function handleDocEditorSubmit(e) {
+      e.preventDefault();
+      const id = document.getElementById('edId').value || `dsk-${Date.now()}`;
+      const existingDoc = await getDocById(id);
+      const role = document.getElementById('edRole').value;
+      const srcUrl = document.getElementById('edSourceUrl').value.trim();
+      const eqMatch = srcUrl.match(/\/framework\/(\d+)/);
+      const rawContent = document.getElementById('edHtml').value.trim();
+      const isHtml = /<[a-z][\s\S]*>/i.test(rawContent);
+      const htmlContent = isHtml ? rawContent : `<p>${escapeHtml(rawContent).replace(/\n/g, '<br>')}</p>`;
+      const tempDiv = document.createElement('div');
+      tempDiv.innerHTML = htmlContent;
+      const plainText = (tempDiv.textContent || '').trim();
+      const refs = document.getElementById('edParentRefs').value.split(',').map(s => s.trim()).filter(Boolean);
+
+      const docObj = {
+        ...(existingDoc || {}),
+        id,
+        eqanunId: eqMatch ? eqMatch[1] : (existingDoc ? existingDoc.eqanunId : ''),
+        title: document.getElementById('edTitle').value.trim(),
+        type: document.getElementById('edType').value,
+        actRole: role,
+        isMain: role === 'Əsas qərar',
+        number: document.getElementById('edNumber').value.trim(),
+        date: document.getElementById('edDate').value,
+        effectiveDate: document.getElementById('edEffectiveDate').value,
+        hadrNumber: document.getElementById('edHadrNumber').value.trim(),
+        hadrDate: document.getElementById('edHadrDate').value,
+        department: document.getElementById('edDepartment').value.trim(),
+        status: document.getElementById('edStatus').value,
+        lifecycleStage: document.getElementById('edLifecycle').value,
+        sourceUrl: srcUrl,
+        html: htmlContent,
+        text: plainText,
+        referencedIds: refs,
+        attachments: editorTempAttachments
+      };
+
+      await putDocFull(docObj);
+      try { localStorage.removeItem(LS_CLEARED_KEY); } catch (err) {}
+      await loadIndexViaCursor();
+      closeModal('adminModal');
+      if (activeDoc && activeDoc.id === id) {
+        await openDocumentById(id, { forceSameTab: true, pushHistory: false, updateHash: false });
+      }
+      showToast(existingDoc ? 'Sənəd yeniləndi.' : 'Yeni sənəd əlavə edildi.');
+    }
+
+    function previewBulkDepartment() {
+      const kw = azLower(document.getElementById('bulkKeyword').value.trim());
+      const box = document.getElementById('bulkPreviewBox');
+      if (!kw) {
+        box.textContent = 'Açar söz daxil edin ki, uyğun aktların sayı və nümunələri görünsün.';
+        return;
+      }
+      const matched = docsIndex.filter(d => (d._titleLower + ' ' + d._numLower).includes(kw));
+      if (matched.length === 0) {
+        box.innerHTML = `<strong>0</strong> uyğun akt tapıldı.`;
+        return;
+      }
+      const samples = matched.slice(0, 5).map(d => `<li class="wrap-safe">${escapeHtml(d.title.slice(0, 110))}</li>`).join('');
+      box.innerHTML = `
+        <div><strong>${matched.length}</strong> uyğun akt tapıldı. Nümunələr:</div>
+        <ul style="margin:6px 0 0 18px; padding:0;">${samples}</ul>
+      `;
+    }
+
+    async function applyBulkDepartment() {
+      const kw = azLower(document.getElementById('bulkKeyword').value.trim());
+      const dept = document.getElementById('bulkDeptName').value.trim();
+      if (!kw || !dept) {
+        showToast('Həm açar sözü, həm də şöbə adını daxil edin.', true);
+        return;
+      }
+      const matchedIds = docsIndex.filter(d => (d._titleLower + ' ' + d._numLower).includes(kw)).map(d => d.id);
+      if (matchedIds.length === 0) {
+        showToast('Uyğun akt tapılmadı.', true);
+        return;
+      }
+      for (const id of matchedIds) {
+        const doc = await getDocById(id);
+        if (doc) {
+          doc.department = dept;
+          await putDocFull(doc);
+        }
+      }
+      if (!managedDepartments.some(x => azLower(x) === azLower(dept))) {
+        managedDepartments.push(dept);
+        managedDepartments.sort((a, b) => a.localeCompare(b, 'az'));
+        saveManagedDepartments();
+      }
+      await loadIndexViaCursor();
+      showToast(`${matchedIds.length} akta "${dept}" şöbəsi təyin edildi.`);
+      previewBulkDepartment();
+    }
+
+    /* =====================================================================
+       QANUNVERİCİLİK / ƏSASNAMƏLƏR VƏ TƏNZİMLƏMƏLƏR
+    ===================================================================== */
+    function openRefModal(key) {
+      currentRefKey = key;
+      document.getElementById('refModalTitle').textContent = key === 'legislation' ? 'Qanunvericilik' : 'Əsasnamələr';
+      renderRefModalList();
+      openModal('refModal');
+    }
+
+    function renderRefModalList() {
+      const list = refLinks[currentRefKey] || [];
+      document.getElementById('refModalList').innerHTML = list.map((item, idx) => `
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 12px; background:var(--slate-50); border:1px solid var(--slate-200); border-radius:8px;">
+          <a class="doc-link wrap-safe" style="font-size:13.5px; color:#1d4ed8;" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)} ↗</a>
+          ${isAdmin ? `<button type="button" class="btn btn-danger btn-sm" style="min-height:28px; padding:2px 8px;" onclick="removeRefLink(${idx})">Sil</button>` : ''}
+        </div>
+      `).join('');
+    }
+
+    function addRefLink() {
+      const t = document.getElementById('refNewTitle').value.trim();
+      const u = document.getElementById('refNewUrl').value.trim();
+      if (!t || !u) return;
+      refLinks[currentRefKey].push({ title: t, url: u });
+      try { localStorage.setItem(LS_REFS_KEY, JSON.stringify(refLinks)); } catch (e) {}
+      document.getElementById('refNewTitle').value = '';
+      document.getElementById('refNewUrl').value = '';
+      renderRefModalList();
+      showToast('Keçid əlavə edildi.');
+    }
+
+    function removeRefLink(idx) {
+      refLinks[currentRefKey].splice(idx, 1);
+      try { localStorage.setItem(LS_REFS_KEY, JSON.stringify(refLinks)); } catch (e) {}
+      renderRefModalList();
+    }
+
+    function openSettingsModal() {
+      document.querySelectorAll('input[name="setResultsOpenMode"]').forEach(r => r.checked = r.value === settings.resultsOpenMode);
+      document.querySelectorAll('input[name="setDocOpenMode"]').forEach(r => r.checked = r.value === settings.docOpenMode);
+      document.querySelectorAll('input[name="setFontFamily"]').forEach(r => r.checked = r.value === settings.fontFamily);
+      document.querySelectorAll('input[name="setStrikeDefault"]').forEach(r => r.checked = r.value === settings.strikeDefault);
+
+      const lastTime = localStorage.getItem(LS_SYNC_TIME_KEY);
+      const timeStr = lastTime ? new Date(lastTime).toLocaleString('az-AZ') : 'Hələ sinxronizasiya olunmayıb';
+      const statusTxt = navigator.onLine ? 'Onlayn' : 'Oflayn rejim';
+      document.getElementById('settingsSyncInfo').textContent =
+        `Yaddaşda: ${docsIndex.length} sənəd • Vəziyyət: ${statusTxt} • Son yenilənmə: ${timeStr}`;
+
+      updateInstallButtonsVisibility();
+      openModal('settingsModal');
+    }
+
+    function saveSettings() {
+      const rom = document.querySelector('input[name="setResultsOpenMode"]:checked');
+      const dom = document.querySelector('input[name="setDocOpenMode"]:checked');
+      const ff = document.querySelector('input[name="setFontFamily"]:checked');
+      const sd = document.querySelector('input[name="setStrikeDefault"]:checked');
+      if (rom) settings.resultsOpenMode = rom.value;
+      if (dom) settings.docOpenMode = dom.value;
+      if (ff) settings.fontFamily = ff.value;
+      if (sd) { settings.strikeDefault = sd.value; hideStrikes = sd.value === 'hide'; }
+      try { localStorage.setItem(LS_SETTINGS_KEY, JSON.stringify(settings)); } catch (e) {}
+      applySettingsToUI();
+      closeModal('settingsModal');
+      showToast('Tənzimləmələr yadda saxlanıldı.');
+    }
+
+    function openConfirmModal(title, message, onConfirm) {
+      document.getElementById('confirmTitle').textContent = title;
+      document.getElementById('confirmMessage').textContent = message;
+      document.getElementById('confirmOkBtn').onclick = async () => {
+        closeModal('confirmModal');
+        await onConfirm();
+      };
+      openModal('confirmModal');
+    }
+
+    function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+
+    function renderStatusBadge(status) {
+      if (status === 'Qüvvədədir') return `<span class="badge badge-active">Qüvvədədir</span>`;
+      if (status === 'Qüvvəyə minməyib') return `<span class="badge badge-pending">Qüvvəyə minməyib</span>`;
+      return `<span class="badge badge-repealed">${escapeHtml(status || 'Ləğv olunub')}</span>`;
+    }
+
+    function formatDateAz(dateStr) {
+      if (!dateStr || !dateStr.includes('-')) return dateStr || '—';
+      const [y, m, d] = dateStr.split('-');
+      return `${d}.${m}.${y}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function readFileAsDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const r = new FileReader();
+        r.onload = () => resolve(r.result);
+        r.onerror = () => reject(r.error);
+        r.readAsDataURL(file);
+      });
+    }
+
+    let toastTimer = null;
+    function showToast(msg, isError = false) {
+      const box = document.getElementById('toastBox');
+      box.textContent = msg;
+      box.classList.toggle('toast-error', isError);
+      box.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => box.classList.add('hidden'), 4200);
+    }
+
+    window.addEventListener('hashchange', handleHashRoute);
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
