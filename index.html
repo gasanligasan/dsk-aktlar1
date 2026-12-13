@@ -2792,7 +2792,7 @@
       isSyncingNow = true;
       try {
         const prevSig = localStorage.getItem(LS_SYNC_SIG_KEY) || '';
-        const needsBootstrap = docsIndex.length <= 2 && localStorage.getItem(LS_CLEARED_KEY) !== '1';
+        const needsBootstrap = docsIndex.length === 0 && localStorage.getItem(LS_CLEARED_KEY) !== '1';
 
         // 1-ci üsul (Tövsiyə olunan): Hissə-hissə sıxılmış baza (data/baza-manifest.json)
         let manifest = null;
@@ -3091,17 +3091,38 @@
     /* =====================================================================
        BAŞLANĞIC YÜKLƏMƏ (KURSOR İLƏ YÜNGÜL AÇILIŞ + AVTOMATİK SİNX)
     ===================================================================== */
+    async function removeLegacyDemoDocs() {
+      const demoChecks = [
+        { id: 'eqanun-58102', hadr: '15201812110051', num: '51/01' },
+        { id: 'eqanun-62973', hadr: '15202611173228', num: '3-34/3-2-28/2026' }
+      ];
+      const toRemove = [];
+      for (const chk of demoChecks) {
+        try {
+          const doc = await getDocById(chk.id);
+          if (doc && String(doc.hadrNumber || '') === chk.hadr && String(doc.number || '') === chk.num) {
+            toRemove.push(chk.id);
+          }
+        } catch (e) {}
+      }
+      if (toRemove.length > 0) {
+        const db = dbInstance || await openDB();
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE_NAME, 'readwrite');
+          const store = tx.objectStore(STORE_NAME);
+          for (const id of toRemove) store.delete(id);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      }
+      return toRemove.length;
+    }
+
     async function ensureDbReady() {
       if (!dbReadyPromise) {
         dbReadyPromise = (async () => {
-          const count = await loadIndexViaCursor();
-          const cleared = localStorage.getItem(LS_CLEARED_KEY) === '1';
-          if (count === 0 && !cleared) {
-            const sample = JSON.parse(JSON.stringify(SAMPLE_DOCS));
-            rebuildTwoWayRelations(sample);
-            await putDocsBatch(sample, true);
-            await loadIndexViaCursor();
-          }
+          await removeLegacyDemoDocs();
+          await loadIndexViaCursor();
         })();
       }
       return dbReadyPromise;

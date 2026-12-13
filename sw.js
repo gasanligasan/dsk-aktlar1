@@ -1,10 +1,10 @@
 /* =====================================================================
-   Service Worker — akt.stat.gov.az (Oflayn PWA v4.3)
+   Service Worker — akt.stat.gov.az (Oflayn PWA v4.4)
    Yüngül tətbiq qabığını (App Shell) keşləyir; baza hissələri isə
    IndexedDB-də (akt_stat_gov_az_v3) saxlandığı üçün telefon yaddaşı
    ikiqat yüklənmir.
 ===================================================================== */
-const CACHE_NAME = 'dsk-akt-shell-v4-3';
+const CACHE_NAME = 'dsk-akt-shell-v4-4';
 const APP_SHELL = [
   './',
   './index.html',
