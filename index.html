@@ -1222,6 +1222,41 @@
       border-bottom: 1px solid var(--slate-200);
     }
 
+    .del-list-wrap {
+      max-height: 360px;
+      overflow-y: auto;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      background: #ffffff;
+    }
+
+    .del-list-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .del-list-row:last-child { border-bottom: none; }
+    .del-list-row:hover { background: var(--slate-50); }
+    .del-list-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+      cursor: pointer;
+    }
+    .del-list-main input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
+      accent-color: #b91c1c;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
     .dept-list-item {
       display: flex;
       align-items: center;
@@ -1599,6 +1634,18 @@
                   <input type="checkbox" name="searchTypeCheck" value="Əmr" />
                   <span>Əmr</span>
                 </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="searchTypeCheck" value="Qanun" />
+                  <span>Qanun</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="searchTypeCheck" value="Fərman" />
+                  <span>Fərman</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="searchTypeCheck" value="NK Qərarı" />
+                  <span>NK Qərarı</span>
+                </label>
               </div>
             </div>
 
@@ -1770,7 +1817,10 @@
         <div class="card" style="overflow:hidden;">
           <div class="card-header">
             <h2>Sənədin Rekvizitləri</h2>
-            <button type="button" id="btnReqEdit" class="btn btn-secondary btn-sm hidden" onclick="editActiveDocument()">Redaktə et</button>
+            <div class="btn-group">
+              <button type="button" id="btnReqEdit" class="btn btn-secondary btn-sm hidden" onclick="editActiveDocument()">Redaktə et</button>
+              <button type="button" id="btnReqDelete" class="btn btn-danger btn-sm hidden" onclick="requestDeleteActiveDocument()">Aktı sil</button>
+            </div>
           </div>
           <div id="requisitesBody"></div>
         </div>
@@ -1903,6 +1953,7 @@
           <button type="button" class="btn btn-sm btn-neutral" data-admintab="editor" onclick="switchAdminTab('editor')">Yeni sənəd / Redaktə</button>
           <button type="button" class="btn btn-sm btn-neutral" data-admintab="departments" onclick="switchAdminTab('departments')">Məsul şöbələr</button>
           <button type="button" class="btn btn-sm btn-neutral" data-admintab="bulk" onclick="switchAdminTab('bulk')">Toplu şöbə təyini</button>
+          <button type="button" class="btn btn-sm btn-neutral" data-admintab="delete" onclick="switchAdminTab('delete')">Aktları sil</button>
         </div>
 
         <div id="adminPanelImport" class="form-stack">
@@ -1943,6 +1994,9 @@
                   <option value="Qərar">Qərar</option>
                   <option value="Sərəncam">Sərəncam</option>
                   <option value="Əmr">Əmr</option>
+                  <option value="Qanun">Qanun</option>
+                  <option value="Fərman">Fərman</option>
+                  <option value="NK Qərarı">NK Qərarı</option>
                 </select>
               </div>
               <div class="field">
@@ -2027,9 +2081,12 @@
               <div id="edFilesList" class="form-stack" style="gap:6px; margin-top:6px;"></div>
             </div>
 
-            <div class="btn-bar">
-              <button type="button" class="btn btn-neutral btn-sm" onclick="resetDocEditor()">Təmizlə</button>
-              <button type="submit" class="btn btn-primary btn-sm">Yadda saxla</button>
+            <div class="btn-bar" style="justify-content:space-between;">
+              <button type="button" id="btnEdDelete" class="btn btn-danger btn-sm hidden" onclick="requestDeleteEditorDocument()">Bu aktı sil</button>
+              <div class="btn-group" style="margin-left:auto;">
+                <button type="button" class="btn btn-neutral btn-sm" onclick="resetDocEditor()">Təmizlə</button>
+                <button type="submit" class="btn btn-primary btn-sm">Yadda saxla</button>
+              </div>
             </div>
           </form>
         </div>
@@ -2066,6 +2123,42 @@
           <div class="btn-bar">
             <button type="button" class="btn btn-primary btn-sm" onclick="applyBulkDepartment()">Uyğun aktlara tətbiq et</button>
           </div>
+        </div>
+
+        <div id="adminPanelDelete" class="hidden form-stack">
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="delSearchInput">Açar söz, № və ya HADR üzrə süz</label>
+              <input type="text" id="delSearchInput" autocomplete="off" oninput="renderDeleteList()" />
+            </div>
+            <div class="field">
+              <label for="delTypeFilter">Aktın növü üzrə süz</label>
+              <select id="delTypeFilter" onchange="renderDeleteList()">
+                <option value="">Hamısı</option>
+                <option value="Qərar">Qərar</option>
+                <option value="Kollegiya Qərarı">Kollegiya Qərarı</option>
+                <option value="Sərəncam">Sərəncam</option>
+                <option value="Əmr">Əmr</option>
+                <option value="Qanun">Qanun</option>
+                <option value="Fərman">Fərman</option>
+                <option value="NK Qərarı">NK Qərarı</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+            <span id="delMatchInfo" style="font-size:12.5px; font-weight:700; color:var(--slate-600);">Cəmi: 0</span>
+            <div class="btn-group">
+              <button type="button" class="btn btn-neutral btn-sm" onclick="toggleSelectAllDeleteVisible()">Görünənləri seç / ləğv et</button>
+              <button type="button" id="btnDelSelectedBulk" class="btn btn-danger btn-sm" disabled onclick="requestDeleteSelectedBulk()">Seçilənləri sil (0)</button>
+            </div>
+          </div>
+
+          <div id="delListContainer" class="del-list-wrap"></div>
+
+          <p style="margin:0; font-size:12px; color:var(--slate-500);">
+            Silinmə bu cihazda dərhal tətbiq olunur. Bütün telefonlarda yenilənməsi üçün <strong>İdxal / İxrac → Bazanı JSON İxrac et</strong> edib <code>baza_hazirla.py</code> ilə <code>data</code> qovluğunu GitHub-a yükləyin.
+          </p>
         </div>
       </div>
       <div class="modal-footer">
@@ -2163,6 +2256,9 @@
 
     function normalizeTypeLabel(rawType) {
       const t = azLower(String(rawType || '').trim());
+      if (t.includes('nazirlər kabinet') || t === 'nk qərarı' || t.startsWith('nk ')) return 'NK Qərarı';
+      if (t.includes('fərman')) return 'Fərman';
+      if (t.includes('qanun') || t.includes('məcəllə')) return 'Qanun';
       if (t.includes('kollegiya')) return 'Kollegiya Qərarı';
       if (t.includes('sərəncam')) return 'Sərəncam';
       if (t.includes('əmr')) return 'Əmr';
@@ -2321,6 +2417,7 @@
     let refLinks = JSON.parse(JSON.stringify(DEFAULT_REFS));
     let deferredInstallPrompt = null;
     let isSyncingNow = false;
+    let selectedDeleteIds = new Set();
 
     let settings = {
       resultsOpenMode: 'same',
@@ -2403,6 +2500,33 @@
         if (onProgress) onProgress(Math.min(i + slice.length, docsArray.length), docsArray.length);
         await new Promise(r => setTimeout(r, 0));
       }
+    }
+
+    async function deleteDocsByIds(ids) {
+      const idList = Array.from(new Set((ids || []).filter(Boolean)));
+      if (!idList.length) return 0;
+      const db = dbInstance || await openDB();
+      await new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        const store = tx.objectStore(STORE_NAME);
+        for (const id of idList) store.delete(id);
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+      const idSet = new Set(idList);
+      docHistory = docHistory.filter(h => !idSet.has(h));
+      idList.forEach(id => selectedDeleteIds.delete(id));
+      await loadIndexViaCursor();
+      if (activeDoc && idSet.has(activeDoc.id)) {
+        activeDoc = null;
+        if (!document.getElementById('viewReader').classList.contains('hidden')) {
+          navigateBack();
+        }
+      }
+      if (!document.getElementById('viewResults').classList.contains('hidden') && currentSearchCriteria) {
+        runResultsFromCriteria(currentSearchCriteria);
+      }
+      return idList.length;
     }
 
     // Yaddaşa 155 MB HTML-i birdəfəyə yükləmədən, kursorla yüngül axtarış indeksi qurur
@@ -3022,6 +3146,7 @@
       document.getElementById('mobAdminRowGuest').classList.toggle('hidden', isAdmin);
       document.getElementById('mobAdminRowLogged').classList.toggle('hidden', !isAdmin);
       document.getElementById('btnReqEdit').classList.toggle('hidden', !isAdmin);
+      document.getElementById('btnReqDelete').classList.toggle('hidden', !isAdmin);
       document.getElementById('refAdminAddBox').classList.toggle('hidden', !isAdmin);
     }
 
@@ -3955,6 +4080,8 @@
       document.getElementById('adminPanelEditor').classList.toggle('hidden', tab !== 'editor');
       document.getElementById('adminPanelDepartments').classList.toggle('hidden', tab !== 'departments');
       document.getElementById('adminPanelBulk').classList.toggle('hidden', tab !== 'bulk');
+      document.getElementById('adminPanelDelete').classList.toggle('hidden', tab !== 'delete');
+      if (tab === 'delete') renderDeleteList();
     }
 
     function handleJsonImport(e) {
@@ -4045,6 +4172,7 @@
     function resetDocEditor() {
       document.getElementById('docEditorForm').reset();
       document.getElementById('edId').value = '';
+      document.getElementById('btnEdDelete').classList.add('hidden');
       editorTempAttachments = [];
       renderEditorAttachments();
     }
@@ -4069,6 +4197,7 @@
       document.getElementById('edSourceUrl').value = d.sourceUrl || '';
       document.getElementById('edHtml').value = d.html || d.text || '';
       editorTempAttachments = Array.isArray(d.attachments) ? JSON.parse(JSON.stringify(d.attachments)) : [];
+      document.getElementById('btnEdDelete').classList.remove('hidden');
       renderEditorAttachments();
       openAdminModal('editor');
     }
@@ -4186,6 +4315,148 @@
       await loadIndexViaCursor();
       showToast(`${matchedIds.length} akta "${dept}" şöbəsi təyin edildi.`);
       previewBulkDepartment();
+    }
+
+    /* Aktların tək-tək və toplu silinməsi */
+    function requestDeleteActiveDocument() {
+      if (!isAdmin || !activeDoc) return;
+      const targetId = activeDoc.id;
+      const targetTitle = activeDoc.title || 'Adsız sənəd';
+      openConfirmModal(
+        'Aktı silmək',
+        `“${targetTitle.slice(0, 140)}” aktı bazadan silinəcək. Davam etmək istəyirsiniz?`,
+        async () => {
+          await deleteDocsByIds([targetId]);
+          showToast('Akt bazadan silindi.');
+        }
+      );
+    }
+
+    function requestDeleteEditorDocument() {
+      if (!isAdmin) return;
+      const targetId = document.getElementById('edId').value;
+      if (!targetId) return;
+      const targetTitle = document.getElementById('edTitle').value.trim() || 'Adsız sənəd';
+      openConfirmModal(
+        'Aktı silmək',
+        `“${targetTitle.slice(0, 140)}” aktı bazadan silinəcək. Davam etmək istəyirsiniz?`,
+        async () => {
+          await deleteDocsByIds([targetId]);
+          resetDocEditor();
+          closeModal('adminModal');
+          showToast('Akt bazadan silindi.');
+        }
+      );
+    }
+
+    function getFilteredDeleteDocs() {
+      const kw = azLower((document.getElementById('delSearchInput').value || '').trim());
+      const typeF = document.getElementById('delTypeFilter').value;
+      const tokens = kw ? kw.split(/\s+/).filter(Boolean) : [];
+      return docsIndex.filter(d => {
+        if (typeF && d.type !== typeF) return false;
+        if (tokens.length) {
+          const hay = `${d._titleLower} ${d._numLower} ${d._hadrLower}`;
+          if (!tokens.every(t => hay.includes(t))) return false;
+        }
+        return true;
+      }).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+    }
+
+    function updateDeleteBulkButton() {
+      const btn = document.getElementById('btnDelSelectedBulk');
+      if (!btn) return;
+      const cnt = selectedDeleteIds.size;
+      btn.textContent = `Seçilənləri sil (${cnt})`;
+      btn.disabled = cnt === 0;
+    }
+
+    function renderDeleteList() {
+      const box = document.getElementById('delListContainer');
+      const info = document.getElementById('delMatchInfo');
+      if (!box || !info) return;
+
+      const matched = getFilteredDeleteDocs();
+      const limit = 100;
+      const shown = matched.slice(0, limit);
+      info.textContent = matched.length > limit
+        ? `Tapıldı: ${matched.length} akt (ilk ${limit} göstərilir — dəqiqləşdirmək üçün açar söz yazın)`
+        : `Tapıldı: ${matched.length} akt`;
+
+      if (shown.length === 0) {
+        box.innerHTML = `<div style="padding:18px; text-align:center; font-size:13px; color:var(--slate-500);">Uyğun akt tapılmadı.</div>`;
+        updateDeleteBulkButton();
+        return;
+      }
+
+      box.innerHTML = shown.map(d => {
+        const checked = selectedDeleteIds.has(d.id) ? 'checked' : '';
+        return `
+          <div class="del-list-row">
+            <label class="del-list-main">
+              <input type="checkbox" ${checked} onchange="toggleDeleteId('${escapeHtml(d.id)}', this.checked)" />
+              <div style="min-width:0;">
+                <div style="font-size:13px; font-weight:700; color:var(--navy-900); line-height:1.35;" class="wrap-safe">${escapeHtml(d.title)}</div>
+                <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:4px; font-size:11.5px; color:var(--slate-600);">
+                  <span class="badge badge-type">${escapeHtml(d.type)}</span>
+                  <span>№ ${escapeHtml(d.number || '—')}</span>
+                  <span>• ${formatDateAz(d.date)}</span>
+                  ${d.hadrNumber ? `<span>• HADR: ${escapeHtml(d.hadrNumber)}</span>` : ''}
+                </div>
+              </div>
+            </label>
+            <button type="button" class="btn btn-danger btn-sm" style="min-height:30px; padding:3px 10px; flex-shrink:0;" onclick="requestDeleteSingleFromList('${escapeHtml(d.id)}')">Sil</button>
+          </div>
+        `;
+      }).join('');
+      updateDeleteBulkButton();
+    }
+
+    function toggleDeleteId(id, isChecked) {
+      if (isChecked) selectedDeleteIds.add(id);
+      else selectedDeleteIds.delete(id);
+      updateDeleteBulkButton();
+    }
+
+    function toggleSelectAllDeleteVisible() {
+      const shown = getFilteredDeleteDocs().slice(0, 100);
+      if (!shown.length) return;
+      const allSelected = shown.every(d => selectedDeleteIds.has(d.id));
+      if (allSelected) {
+        shown.forEach(d => selectedDeleteIds.delete(d.id));
+      } else {
+        shown.forEach(d => selectedDeleteIds.add(d.id));
+      }
+      renderDeleteList();
+    }
+
+    function requestDeleteSingleFromList(id) {
+      if (!isAdmin) return;
+      const entry = docsIndex.find(d => d.id === id);
+      const title = entry ? entry.title : id;
+      openConfirmModal(
+        'Aktı silmək',
+        `“${title.slice(0, 140)}” aktı bazadan silinəcək. Davam etmək istəyirsiniz?`,
+        async () => {
+          await deleteDocsByIds([id]);
+          renderDeleteList();
+          showToast('Akt bazadan silindi.');
+        }
+      );
+    }
+
+    function requestDeleteSelectedBulk() {
+      if (!isAdmin || selectedDeleteIds.size === 0) return;
+      const ids = Array.from(selectedDeleteIds);
+      openConfirmModal(
+        'Seçilmiş aktları silmək',
+        `Seçilmiş ${ids.length} akt bazadan birdəfəlik silinəcək. Davam etmək istəyirsiniz?`,
+        async () => {
+          const n = await deleteDocsByIds(ids);
+          renderDeleteList();
+          showToast(`${n} akt bazadan silindi.`);
+        }
+      );
     }
 
     /* =====================================================================
