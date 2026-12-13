@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 4,
+  "version": "ea28a988dbe1d8ca",
+  "generatedAt": "2026-12-13T20:02:03.838137",
+  "totalDocs": 714,
+  "totalGzBytes": 14688526,
+  "chunks": [
+    {
+      "file": "data/chunk-001.json.gz",
+      "count": 114,
+      "gzBytes": 620134,
+      "rawBytes": 4893372,
+      "sha256": "d12d04fc5fb7d8c3"
+    },
+    {
+      "file": "data/chunk-002.json.gz",
+      "count": 61,
+      "gzBytes": 415790,
+      "rawBytes": 5220356,
+      "sha256": "bd0ce28daf2b2767"
+    },
+    {
+      "file": "data/chunk-003.json.gz",
+      "count": 50,
+      "gzBytes": 526123,
+      "rawBytes": 5228989,
+      "sha256": "06625e3ecd8c454e"
+    },
+    {
+      "file": "data/chunk-004.json.gz",
+      "count": 43,
+      "gzBytes": 457637,
+      "rawBytes": 5015111,
+      "sha256": "32e74afb275b28c7"
+    },
+    {
+      "file": "data/chunk-005.json.gz",
+      "count": 72,
+      "gzBytes": 522003,
+      "rawBytes": 5217583,
+      "sha256": "bb77cb566fc32db7"
+    },
+    {
+      "file": "data/chunk-006.json.gz",
+      "count": 71,
+      "gzBytes": 454789,
+      "rawBytes": 4853355,
+      "sha256": "8cecfabfb4ef1412"
+    },
+    {
+      "file": "data/chunk-007.json.gz",
+      "count": 22,
+      "gzBytes": 329680,
+      "rawBytes": 4448876,
+      "sha256": "ae86954749b930f2"
+    },
+    {
+      "file": "data/chunk-008.json.gz",
+      "count": 8,
+      "gzBytes": 653615,
+      "rawBytes": 5035516,
+      "sha256": "cf739ab418096db8"
+    },
+    {
+      "file": "data/chunk-009.json.gz",
+      "count": 31,
+      "gzBytes": 422908,
+      "rawBytes": 5090134,
+      "sha256": "93aab9535a124d44"
+    },
+    {
+      "file": "data/chunk-010.json.gz",
+      "count": 35,
+      "gzBytes": 627476,
+      "rawBytes": 5140667,
+      "sha256": "e400549b7ab0130f"
+    },
+    {
+      "file": "data/chunk-011.json.gz",
+      "count": 32,
+      "gzBytes": 419880,
+      "rawBytes": 4202185,
+      "sha256": "97dc543758da53f9"
+    },
+    {
+      "file": "data/chunk-012.json.gz",
+      "count": 27,
+      "gzBytes": 587858,
+      "rawBytes": 5212879,
+      "sha256": "ec886412604d324e"
+    },
+    {
+      "file": "data/chunk-013.json.gz",
+      "count": 38,
+      "gzBytes": 541560,
+      "rawBytes": 5226982,
+      "sha256": "2a6d59a8dce74a99"
+    },
+    {
+      "file": "data/chunk-014.json.gz",
+      "count": 21,
+      "gzBytes": 560434,
+      "rawBytes": 5193332,
+      "sha256": "f362a5d4db9a737e"
+    },
+    {
+      "file": "data/chunk-015.json.gz",
+      "count": 25,
+      "gzBytes": 425243,
+      "rawBytes": 5215435,
+      "sha256": "a2271d427253aff4"
+    },
+    {
+      "file": "data/chunk-016.json.gz",
+      "count": 11,
+      "gzBytes": 375736,
+      "rawBytes": 4643427,
+      "sha256": "6a044cc2b6b7781e"
+    },
+    {
+      "file": "data/chunk-017.json.gz",
+      "count": 17,
+      "gzBytes": 310208,
+      "rawBytes": 4624348,
+      "sha256": "6e89bf07810c8598"
+    },
+    {
+      "file": "data/chunk-018.json.gz",
+      "count": 5,
+      "gzBytes": 563227,
+      "rawBytes": 5174795,
+      "sha256": "367316d2cb0ac446"
+    },
+    {
+      "file": "data/chunk-019.json.gz",
+      "count": 7,
+      "gzBytes": 687879,
+      "rawBytes": 4880276,
+      "sha256": "de7178d06965f858"
+    },
+    {
+      "file": "data/chunk-020.json.gz",
+      "count": 5,
+      "gzBytes": 515290,
+      "rawBytes": 3983786,
+      "sha256": "f23613371ba13ab8"
+    },
+    {
+      "file": "data/chunk-021.json.gz",
+      "count": 1,
+      "gzBytes": 167974,
+      "rawBytes": 1498113,
+      "sha256": "ef57912fd768c263"
+    },
+    {
+      "file": "data/chunk-022.json.gz",
+      "count": 1,
+      "gzBytes": 715218,
+      "rawBytes": 5058096,
+      "sha256": "317a2f157cb12d67"
+    },
+    {
+      "file": "data/chunk-023.json.gz",
+      "count": 1,
+      "gzBytes": 169802,
+      "rawBytes": 1188233,
+      "sha256": "a1f202da1f5ce907"
+    },
+    {
+      "file": "data/chunk-024.json.gz",
+      "count": 1,
+      "gzBytes": 827713,
+      "rawBytes": 6512755,
+      "sha256": "d2ab3d2ad4656356"
+    },
+    {
+      "file": "data/chunk-025.json.gz",
+      "count": 1,
+      "gzBytes": 468896,
+      "rawBytes": 4220917,
+      "sha256": "a105df14c7229242"
+    },
+    {
+      "file": "data/chunk-026.json.gz",
+      "count": 1,
+      "gzBytes": 1000698,
+      "rawBytes": 6370130,
+      "sha256": "59f05c929f5c8ade"
+    },
+    {
+      "file": "data/chunk-027.json.gz",
+      "count": 3,
+      "gzBytes": 706935,
+      "rawBytes": 5005693,
+      "sha256": "2df80975d7d05cbb"
+    },
+    {
+      "file": "data/chunk-028.json.gz",
+      "count": 10,
+      "gzBytes": 613820,
+      "rawBytes": 4171928,
+      "sha256": "45eacc3343f219eb"
+    }
+  ]
+}
